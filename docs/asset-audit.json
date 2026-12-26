@@ -1,0 +1,242 @@
+[
+  {
+    "name": "trex",
+    "vertices": 31079,
+    "triangles": 58198,
+    "bones": 16,
+    "geometrySHA256": "f4152e2a370fb32bf1be72b4867cfae153f5a61aca8cbe2b71dd0cb043f8e486",
+    "atlasSHA256": "c346a58f7322e360fba4df76a844b6531356fc4bee64dae3894f5be0cbb7869b"
+  },
+  {
+    "name": "triceratops",
+    "vertices": 37807,
+    "triangles": 70436,
+    "bones": 16,
+    "geometrySHA256": "f221a5fd253b9ca447b9df65bf752da9cf57a2d9b9427e5884fa194d7664a865",
+    "atlasSHA256": "3a5c4051fff00f81e0fe13fd7d7bfa2ae01008dec21c40a652d080a3d386866d"
+  },
+  {
+    "name": "stegosaurus",
+    "vertices": 30166,
+    "triangles": 56462,
+    "bones": 16,
+    "geometrySHA256": "8f621ac998ffad2226eaadc261bd3a033e77944a8c63a61bc938c42258645456",
+    "atlasSHA256": "168b7419635d0ce6509730342070c6c966258f17d4389fb459cd4e5c5b1d0acd"
+  },
+  {
+    "name": "spinosaurus",
+    "vertices": 33897,
+    "triangles": 63397,
+    "bones": 16,
+    "geometrySHA256": "d155079e815587e3ceaffcf47be65a277fc17f411923ca7089c2b8ad4374b4da",
+    "atlasSHA256": "86711d06dab0dbc8570057403018cc66fbc73fe092e38dbd25e515f63c11b9e3"
+  },
+  {
+    "name": "ankylosaurus",
+    "vertices": 35343,
+    "triangles": 66046,
+    "bones": 16,
+    "geometrySHA256": "ec50f3cea77189eb597fcb51b9dc7c4300c991f1a2c048325e98ed330e28ec41",
+    "atlasSHA256": "d23983a11d98966bd01e90cc3c8056d980b51fab61f927c1f578ef559f4e6ceb"
+  },
+  {
+    "name": "carnotaurus",
+    "vertices": 31624,
+    "triangles": 59166,
+    "bones": 16,
+    "geometrySHA256": "9ba62b18bc8070851d82c703bad140d848508e1a5dac0864d99d6afbfb8b7db6",
+    "atlasSHA256": "50d26d0ff23ef094d6bd9327e4250b2146d909ecf727324307fd484f76c35b9a"
+  },
+  {
+    "name": "pachycephalosaurus",
+    "vertices": 30106,
+    "triangles": 56430,
+    "bones": 16,
+    "geometrySHA256": "074ba4d706c6fbe8266df59cd65d6b5e734240b9a9dedc8756aa260f2ddad6e9",
+    "atlasSHA256": "c779f8903dab47b2ed12b25cee6e43a666f97bf051245ba602c489e701e24aad"
+  },
+  {
+    "name": "oviraptor",
+    "vertices": 30469,
+    "triangles": 57294,
+    "bones": 16,
+    "geometrySHA256": "5d33eb9024733ff5d2ea81fafe49f90701cf8d9d1716b3d46b5bd29c486587c1",
+    "atlasSHA256": "4aa0f8e7e5d950dab6e6afcb456f441944b46486dd2c0c074f5b8656319b5b1c"
+  },
+  {
+    "name": "pterodactylus",
+    "vertices": 24002,
+    "triangles": 45016,
+    "bones": 16,
+    "geometrySHA256": "6a4003dd006827eb481add679100210a4bc3a3265d7ae4efe874ad2a4ece8928",
+    "atlasSHA256": "7957bb4e72ad3152fc9af71c1933477621db4c0cfbb408e716d8bee25377a385"
+  },
+  {
+    "name": "plesiosaurus",
+    "vertices": 21407,
+    "triangles": 40072,
+    "bones": 16,
+    "geometrySHA256": "302c29c18bd3ca439fc12b3bca53d560ef515949987191c8b6e863f04401a17e",
+    "atlasSHA256": "b596d575be07bc309f77f282f9562168e99bbc6a8e47980ccaba8c900654a327"
+  },
+  {
+    "name": "velociraptor",
+    "vertices": 30626,
+    "triangles": 57118,
+    "bones": 16,
+    "geometrySHA256": "2bc78523867242b9ab5a9af1a197831f9452e04de83a8bf43e6319f5e30ad92b",
+    "atlasSHA256": "7c8a67720ffcd7d54408f3eec50073516025268e4cbbe3d5223e4cd7beccc335"
+  },
+  {
+    "name": "parasaurolophus",
+    "vertices": 26553,
+    "triangles": 49768,
+    "bones": 16,
+    "geometrySHA256": "69522d838d8af23a431de0af9946fc6a1b924e31216b4568cd60932aa2ca6981",
+    "atlasSHA256": "dfdfcc74320721d48c6470c59f87ab0fabf9c5f705e6178694014ce01a4c25a1"
+  },
+  {
+    "name": "brachiosaurus",
+    "vertices": 27312,
+    "triangles": 50980,
+    "bones": 16,
+    "geometrySHA256": "ac053da25bbae09b98a0f9c9c97b7a77dc204aace37696dcde816effd52b5156",
+    "atlasSHA256": "da3de085ee1953b258420b03b210e98e2aec3c9bcb7348f4a41bdfee7e3a8fa6"
+  },
+  {
+    "name": "compsognathus",
+    "vertices": 33090,
+    "triangles": 61850,
+    "bones": 16,
+    "geometrySHA256": "d2340e10daedafd4b38f0526fb6427b6ab40a77d758864d5f3f244b0875ffcb7",
+    "atlasSHA256": "cae0222a462a14e69255a129fb5669181c10ec1464cfabf86125675f1bb5c130"
+  },
+  {
+    "name": "dilophosaurus",
+    "vertices": 29534,
+    "triangles": 55314,
+    "bones": 16,
+    "geometrySHA256": "1efe53f166e214e36ea80a7acdac83585e63d9d0996b74ce67e9364495611dec",
+    "atlasSHA256": "830873d0258897d43219e69a5f7de3c5dcc112edcf173e39edeb5333351985a1"
+  },
+  {
+    "name": "styracosaurus",
+    "vertices": 36987,
+    "triangles": 69170,
+    "bones": 16,
+    "geometrySHA256": "ccfa24f383b01d79d7b747ce93d0e4fa580619a9e64e53bcc1d7e52e974ed9b2",
+    "atlasSHA256": "f11c0bb809b5b17bd81ce2a199a0f95cf397e77f376332c87ceb1be3a43fd3ec"
+  },
+  {
+    "name": "diplodocus",
+    "vertices": 28884,
+    "triangles": 53690,
+    "bones": 16,
+    "geometrySHA256": "18298e401bd7783d10de04911966438681e1593a5a636549d9851471a1a13e20",
+    "atlasSHA256": "f7a9ceab509e5b234b412bcf7032ad8e5669361caca4041c052a2017b9c64ada"
+  },
+  {
+    "name": "therizinosaurus",
+    "vertices": 30166,
+    "triangles": 56700,
+    "bones": 16,
+    "geometrySHA256": "b543f7aaebecd7b3da52044a2bc88358751436718a07cfc09daf5e634270b65a",
+    "atlasSHA256": "ab13737a7f0839c3a70e0fe8c2bf6267588c576290e625de7b4d42ee437c55ec"
+  },
+  {
+    "name": "allosaurus",
+    "vertices": 29174,
+    "triangles": 54664,
+    "bones": 16,
+    "geometrySHA256": "197dd3228df16cb6d2b6ae42b291686df7132a305de2d007a58b440ec47cde1c",
+    "atlasSHA256": "a2918f88c2684a6ec4da80b3d92cfc81593e9f0df9a147e67a0375300554294e"
+  },
+  {
+    "name": "kentrosaurus",
+    "vertices": 32436,
+    "triangles": 60346,
+    "bones": 16,
+    "geometrySHA256": "811f77bae8e59c3b51ebb18ba20cf3ebbe26dddac761ad0c67f67f6c15d272b7",
+    "atlasSHA256": "621300fa0c64080eb4b8a2e322f3fc8b72a9d8602c1662e47cf385147d35ba83"
+  },
+  {
+    "name": "corythosaurus",
+    "vertices": 26949,
+    "triangles": 50590,
+    "bones": 16,
+    "geometrySHA256": "fbcc4e4353e0353c157ad7669b9d4c971360db0e5e8a353daf6ccdfaa095d5f8",
+    "atlasSHA256": "5199fe929bf94d6dcc416e8b51fd7c900df58f230d093cff2a2e732a8f38db15"
+  },
+  {
+    "name": "amargasaurus",
+    "vertices": 34079,
+    "triangles": 63402,
+    "bones": 16,
+    "geometrySHA256": "4bb5bd0445ea0e604a8f790297f8d206e4d82b33cf62e38f48f746e1e17d9c1d",
+    "atlasSHA256": "041680b748a62bb25d1f871190db40ad484a8a619c4da2989b5a79ea118aecb5"
+  },
+  {
+    "name": "iguanodon",
+    "vertices": 28891,
+    "triangles": 54062,
+    "bones": 16,
+    "geometrySHA256": "6806e314011b0c28c6b0779b08cc39587d7977fc248b13a0e1b098338c241c11",
+    "atlasSHA256": "066f855e51d90c04330b7419d460e6fa27dd441b324ba4eec649be22abc499e9"
+  },
+  {
+    "name": "ceratosaurus",
+    "vertices": 31891,
+    "triangles": 59614,
+    "bones": 16,
+    "geometrySHA256": "7dafad45190a5810e9bb38c42e7f196e771939e5de776977c6dbf8a2a7ab6a66",
+    "atlasSHA256": "ae1ab88aac327eb7181b1deb1767d5bed25c7f48b30926a9d954ac3d4e5d7059"
+  },
+  {
+    "name": "gallimimus",
+    "vertices": 29641,
+    "triangles": 55316,
+    "bones": 16,
+    "geometrySHA256": "969031b062bcb0a87ec0b6ee8c03a351a38c6221809a0bb7df58e9d986d3ccd7",
+    "atlasSHA256": "1808f4697ad5be3eebfc3f4d40f3eaa8c90be25d5845d3de209e140fb1589a7c"
+  },
+  {
+    "name": "pachyrhinosaurus",
+    "vertices": 37828,
+    "triangles": 70656,
+    "bones": 16,
+    "geometrySHA256": "f1c953b6b2916fff88cb3f31313e338c37114acde5530eae0bd8582d451469f9",
+    "atlasSHA256": "609b58bd1769e2fb8684764a028075f23749b56dc985c542b2f7fd5fb2fc5af2"
+  },
+  {
+    "name": "baryonyx",
+    "vertices": 31262,
+    "triangles": 58402,
+    "bones": 16,
+    "geometrySHA256": "a58df3d3e4ccb3286f5f4ea11764fc48ebd092ed21126110ca9600ac4366696c",
+    "atlasSHA256": "bd79c3f378b2213d1bde3b53eac6d5b348ad17d59ac630c507a233e1f7a1ef00"
+  },
+  {
+    "name": "edmontonia",
+    "vertices": 38843,
+    "triangles": 72360,
+    "bones": 16,
+    "geometrySHA256": "956476ac1d786cd8cf5eae92179774c24e4c4ac1a8577fc0666a219791314511",
+    "atlasSHA256": "6e7f93a2e8258a49fa9dfcd51e43f618a29ba89de0cc0a34902021b10a06b6a6"
+  },
+  {
+    "name": "microraptor",
+    "vertices": 33452,
+    "triangles": 62788,
+    "bones": 16,
+    "geometrySHA256": "3cf037096b9e27e0aa13da72f5f3c0f0d19110f9e10f98584dfe3206202ae6d5",
+    "atlasSHA256": "19c9782892b14135314620c65d09e8609486184bc4bdd5939f5d0aa9d8ae5f2b"
+  },
+  {
+    "name": "dracorex",
+    "vertices": 34351,
+    "triangles": 64028,
+    "bones": 16,
+    "geometrySHA256": "75eaf04b541fc95025458baeccd211d47199c7dda7d333dd7fc9c48f2f658a11",
+    "atlasSHA256": "7c84f66dadd463a1879ea37bcbffb7c0eee038400682bda169619cd4430e6d9d"
+  }
+]

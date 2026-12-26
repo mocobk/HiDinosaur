@@ -1,0 +1,27 @@
+{
+  "armRaiseMax" : 0.74634552001953125,
+  "fps" : 30,
+  "frames" : 600,
+  "mockInput" : {
+    "frames" : 0
+  },
+  "note" : "公开视频经真实 Vision 请求分析，用于代替摄像头；模拟输入为应用内置演示模式。二者都不是实时摄像头追踪。",
+  "species" : [
+    "gen-trex",
+    "gen-triceratops"
+  ],
+  "video" : "Tests\/Fixtures\/sign-language-cc0.webm",
+  "videoInput" : {
+    "faceFrames" : 600,
+    "frames" : 600,
+    "handFrames" : 519,
+    "jawOpenRange" : [
+      0,
+      0.81102448701858521
+    ],
+    "yawRange" : [
+      -0,
+      -0
+    ]
+  }
+}

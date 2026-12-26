@@ -1,0 +1,29 @@
+{
+  "failed": 0,
+  "devices": [
+    "iphone",
+    "ipad"
+  ],
+  "passed": {
+    "iphone": [
+      "testBackToSelection",
+      "testGalleryAndGroupDemo",
+      "testImmersiveGifts",
+      "testInteractivePlaybook",
+      "testLandscapeRightFist",
+      "testSelectionScreenAndNavigation",
+      "testStackAndPagePhotos",
+      "testVoiceAndViewport"
+    ],
+    "ipad": [
+      "testBackToSelection",
+      "testGalleryAndGroupDemo",
+      "testImmersiveGifts",
+      "testInteractivePlaybook",
+      "testLandscapeRightFist",
+      "testSelectionScreenAndNavigation",
+      "testStackAndPagePhotos",
+      "testVoiceAndViewport"
+    ]
+  }
+}

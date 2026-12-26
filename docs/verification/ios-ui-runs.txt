@@ -1,0 +1,65 @@
+iphone
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testBackToSelection]' passed (7.897 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testGalleryAndGroupDemo]' passed (17.122 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testImmersiveGifts]' passed (28.671 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testInteractivePlaybook]' passed (23.990 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testLandscapeRightFist]' passed (13.173 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testSelectionScreenAndNavigation]' passed (13.259 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testStackAndPagePhotos]' passed (26.605 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testVoiceAndViewport]' passed (18.753 seconds).
+Executed 8 tests, with 0 failures (0 unexpected) in 149.470 (149.474) seconds
+** TEST SUCCEEDED **
+f3a3ec818bf5da7567e405708d67b42f159ca79943fc40fe3817caff2c4707c2  iphone/group.png
+762c67430cc0b07a63929765b73cb4c46925a922837c2fdbbbf9a33ac29a8730  iphone/immersive.png
+caffadd400a74a3fa54e29d3119de2e5cae5227dcfbaf42da9a352c754fb213a  iphone/gift-dance.png
+68258d3d840c03047102d6ba81476a7d21ff2190c549a35ee76faa5b5afcc8b0  iphone/playbook.png
+9af5703fa574a2060bb508edcdb34db2a9f271ef049b7e71098278a1a329c2d7  iphone/christmas.png
+3f62611001c12aa656dd4a29c0d36ed82a2625b8de0a8430056714b3fb0520aa  iphone/guests.png
+0a5fcdde3dc58c8f7129d93b02c895071d148e569004fccc0c7a8c4be824ad3f  iphone/snow.png
+8d510d66e4a70e2ee177b8613565204ff1f58d6c84bb5f66cbd86efb85b1690e  iphone/right-fist-1.png
+fdc03eda8f33e324e52db83badce80b1a93247ab3542e864b746c4dd824f8356  iphone/right-fist-3.png
+2382ff1d96315c06bbfd3679fbb5a7b6259854fe293c9bbd6250d6bf6fba68cd  iphone/right-fist-4.png
+995c86a48e871260e8da83b287c4ef8d0d34e9562c6dc952c2c0b0359ac4e4db  iphone/selection-portrait.png
+c481018fa66bffe770a7fb7498c3cd511d3f6466978539d0525765498e733530  iphone/interaction-portrait.png
+89a5cabc659405ef129be1f7f95dd63d24289b430b119d304fc311209b4564e6  iphone/interaction-demo.png
+f73a1c5daa398e693b5b622412ac145d3f2facb15906ce3ab6839ab905097f6e  iphone/interaction-landscapeLeft.png
+8064126295b677289ff662b10d4e0949e6c44a0866aa6a7dd104751143a970da  iphone/interaction-portraitUpsideDown.png
+ac8d700afc828c3477752f44a01478d56c4475b0b39d75b2f0dff0c6bd6d83c9  iphone/interaction-landscapeRight.png
+6d4c515302d4e44a5a8947158c7f86def06d6638e2f40b4e914ff1a1abbb5ee8  iphone/photo-stack.png
+44701ff894399085e4887221a0147f0cb0d07e3792f9cd9b5da454db57eab64d  iphone/album.png
+a83cd6976f9ef67b42d2f75090ecd2ced7a78810b0fca8a700b1df04dd729abd  iphone/centered-1.png
+a09521571a3a3c0fe44636ff9946fd2b13627f0ee1634f33ee91e1b46c854aba  iphone/centered-3.png
+1b2c64382d0685c62b56067cd4852405bd052d438c854f75f80be07d08351023  iphone/centered-4.png
+
+ipad
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testBackToSelection]' passed (8.047 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testGalleryAndGroupDemo]' passed (14.320 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testImmersiveGifts]' passed (28.858 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testInteractivePlaybook]' passed (22.967 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testLandscapeRightFist]' passed (13.534 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testSelectionScreenAndNavigation]' passed (13.560 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testStackAndPagePhotos]' passed (26.708 seconds).
+Test Case '-[HiDinosaurIOSUITests.HiDinosaurIOSUITests testVoiceAndViewport]' passed (18.963 seconds).
+Executed 8 tests, with 0 failures (0 unexpected) in 146.957 (146.959) seconds
+** TEST SUCCEEDED **
+574a5cbc8bb2f4a4d4013c9794f00a8f5617add10f630a2d8df01001116bb074  ipad/group.png
+38e855737cb5d8e7402354c80cd38b081ffc77c954df6ce3c086034fa0676d24  ipad/immersive.png
+255bca32226ad57caa401663e4282f26c959ccc1b81a38cc8a84cbd2bc6009a3  ipad/gift-dance.png
+559b6657015bc0fa783800b5345a3bc97cab6da3fd948d40d4e73f22dc1be644  ipad/playbook.png
+c799ccd7808d5b246dbe948d329d803faaa667a6430ca6501bcbc6ad417f64cd  ipad/christmas.png
+8a33068f9e193abb337a0e66af9a0578f55f814ff292ce55cc8cc415a06fbf5a  ipad/guests.png
+d56c62130d6e21ae96fe861d896308774bbb1a1c0f3c31091b76dd2e664528c2  ipad/snow.png
+290129eeeecf3ac865d69de22ce663bc7ef3f54c31e5c92d17f10c3e7a93b393  ipad/right-fist-1.png
+ba1b17d3b09fc5b88cf3dafcf85399c9d04b765f8c86ff0763138ab5825ad0de  ipad/right-fist-3.png
+1b3cf0c7cd977da836f0453be515942f4576c475c6bb37d30c6ef1571fc9d24b  ipad/right-fist-4.png
+f92833c73667f284d11b1edcce7d56cbf8ce01080b1f21f19b3563baa02307ca  ipad/selection-portrait.png
+8481ab029a82dfbdf12e66cd59d19d20610514685798dc6f8901d86bf2d002f2  ipad/interaction-portrait.png
+60167fad3b3fb8301d1e17a156c989a8864560a2c516415bfdcf0224f6901caa  ipad/interaction-demo.png
+93068af84f9b33df2a68d8f65e545a558483106df77ab49472c7f7134360d251  ipad/interaction-landscapeLeft.png
+418859973d5811da96a8a572ef263dddd67ff501b758b22cfda9d1c85eadf0c1  ipad/interaction-portraitUpsideDown.png
+ed36a170b561070ede67adc802e77b5632ab7543fd0fe35266a289b7af3eada3  ipad/interaction-landscapeRight.png
+8f8e7ed863c23b1a4bf43b3b1e8fa70db29c886dff055049c6145a17a5cc35f2  ipad/photo-stack.png
+3d5de85c4ac3d2e56230916a21bda0550675107642608366c0b62f1912e482f1  ipad/album.png
+7d3f29269c81caf075f87e30de741a54b8cd816e1f4319fbe1eeb9215c52a957  ipad/centered-1.png
+9796ec25adce9e951642c2a2cf1856b64a80e86e675247b191c1d67aefd4da4b  ipad/centered-3.png
+7449585c59de6e242298bd3243def7ac8147da5d9c80f74ce5b7aba65c76518e  ipad/centered-4.png

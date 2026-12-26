@@ -1,0 +1,817 @@
+{
+  "failed": 0,
+  "generatedAt": "2026-12-19T02:14:54Z",
+  "macOS": "Version 15.5 (Build 24F74)",
+  "passed": 101,
+  "results": [
+    {
+      "category": "资源与绑定",
+      "detail": "实际 30 种",
+      "id": "A1",
+      "inputSource": "SIMULATED",
+      "name": "目录至少包含 30 种恐龙",
+      "passed": true
+    },
+    {
+      "category": "资源与绑定",
+      "detail": "全部通过",
+      "id": "A2",
+      "inputSource": "SIMULATED",
+      "name": "30 个模型全部可加载并绑定贴图和骨骼",
+      "passed": true
+    },
+    {
+      "category": "资源与绑定",
+      "detail": "",
+      "id": "A3",
+      "inputSource": "SIMULATED",
+      "name": "静止姿态下 CPU 蒙皮与分析结果一致",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "",
+      "id": "B1",
+      "inputSource": "SIMULATED",
+      "name": "初始处于选择界面",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "mode=interacting rig=gen-trex",
+      "id": "B2",
+      "inputSource": "SIMULATED",
+      "name": "选择霸王龙后进入互动并加载模型",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "",
+      "id": "B3",
+      "inputSource": "SIMULATED",
+      "name": "返回选择界面后清空模型与背景",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "rig=gen-triceratops",
+      "id": "B4",
+      "inputSource": "SIMULATED",
+      "name": "切换到三角龙后模型更换",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "night → meadow",
+      "id": "B5",
+      "inputSource": "SIMULATED",
+      "name": "切换恐龙后背景重新随机且不与上一个重复",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "缓存命中后不再重新解析模型",
+      "id": "B6",
+      "inputSource": "SIMULATED",
+      "name": "再次选择同一恐龙复用已缓存的绑定",
+      "passed": true
+    },
+    {
+      "category": "选择与切换",
+      "detail": "",
+      "id": "B7",
+      "inputSource": "SIMULATED",
+      "name": "30 种恐龙均可选择",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "Δx=0.251",
+      "id": "C1",
+      "inputSource": "SIMULATED",
+      "name": "头部偏航 → 恐龙头部同向转动",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "pose.headYaw=0.600 (输入 0.600)",
+      "id": "C1b",
+      "inputSource": "SIMULATED",
+      "name": "映射值保持 1:1（夸张层不改变主映射）",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "Δy=0.249",
+      "id": "C2",
+      "inputSource": "SIMULATED",
+      "name": "抬头 → 恐龙头部上仰",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "Δy=-0.115",
+      "id": "C3",
+      "inputSource": "SIMULATED",
+      "name": "张嘴 → 恐龙头部下方下颌张开",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "pose.jawOpen=1.000",
+      "id": "C3b",
+      "inputSource": "SIMULATED",
+      "name": "张嘴幅度与输入一致",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "同侧眼睑 z 位移 0.189，另一侧 -0.005",
+      "id": "C4",
+      "inputSource": "SIMULATED",
+      "name": "闭眼 → 屏幕同侧眼睑向前闭合、另一侧保持睁开",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "armL 3D Δ=0.882, armR Δy=0.088（身体倾斜带来的残余位移）",
+      "id": "C5",
+      "inputSource": "SIMULATED",
+      "name": "屏幕右侧举手 → 恐龙同侧前肢抬起",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "armR 3D Δ=0.882, armL Δy=0.088",
+      "id": "C6",
+      "inputSource": "SIMULATED",
+      "name": "屏幕左侧举手 → 恐龙另一侧前肢抬起",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "armSwingLeft=0.96",
+      "id": "C7",
+      "inputSource": "SIMULATED",
+      "name": "手部水平位置 → 前肢摆动",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "yaw=0.000 jaw=0.000",
+      "id": "C8",
+      "inputSource": "SIMULATED",
+      "name": "面部离开画面后回到待机姿态",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "收敛用了 1 帧（60Hz）",
+      "id": "C9",
+      "inputSource": "SIMULATED",
+      "name": "平滑延迟在 0.25 秒以内",
+      "passed": true
+    },
+    {
+      "category": "动作映射",
+      "detail": "",
+      "id": "C10",
+      "inputSource": "SIMULATED",
+      "name": "30 种恐龙的头部均响应偏航输入",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "scale=1.15",
+      "id": "D1",
+      "inputSource": "SIMULATED",
+      "name": "放大后缩放系数增加",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "scale=1.00",
+      "id": "D2",
+      "inputSource": "SIMULATED",
+      "name": "缩小后缩放系数减小",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "max=3.00 min=0.50",
+      "id": "D3",
+      "inputSource": "SIMULATED",
+      "name": "缩放被限制在合理范围内",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "",
+      "id": "D4",
+      "inputSource": "SIMULATED",
+      "name": "重置缩放",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "相机距离 6.60 → 3.30",
+      "id": "D5",
+      "inputSource": "SIMULATED",
+      "name": "缩放通过相机推拉实现（背景为屏幕空间图像，不受影响）",
+      "passed": true
+    },
+    {
+      "category": "缩放",
+      "detail": "",
+      "id": "D6",
+      "inputSource": "SIMULATED",
+      "name": "缩放不改变背景",
+      "passed": true
+    },
+    {
+      "category": "随机背景",
+      "detail": "20 次选择得到 9 种不同背景，连续重复 0 次",
+      "id": "E1",
+      "inputSource": "SIMULATED",
+      "name": "每次选择都会重新随机背景且不连续重复",
+      "passed": true
+    },
+    {
+      "category": "随机背景",
+      "detail": "主题=night，300 帧 + 缩放后图像逐字节一致",
+      "id": "E2",
+      "inputSource": "SIMULATED",
+      "name": "互动过程中背景保持稳定",
+      "passed": true
+    },
+    {
+      "category": "随机背景",
+      "detail": "",
+      "id": "E3",
+      "inputSource": "SIMULATED",
+      "name": "相同种子渲染结果可复现，不同种子结果不同",
+      "passed": true
+    },
+    {
+      "category": "随机背景",
+      "detail": "采样到 1059 种颜色",
+      "id": "E4",
+      "inputSource": "SIMULATED",
+      "name": "背景图像内容非空",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "未获得摄像头权限。请在「系统设置 › 隐私与安全性 › 摄像头」中允许 HiDinosaur。",
+      "id": "F1",
+      "inputSource": "SIMULATED",
+      "name": "摄像头权限被拒绝时给出明确提示且不崩溃",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "未检测到可用的摄像头，请连接摄像头后重试",
+      "id": "F2",
+      "inputSource": "SIMULATED",
+      "name": "摄像头不可用时给出明确提示且不崩溃",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "未检测到面部：请正对摄像头，并保持光线充足",
+      "id": "F3",
+      "inputSource": "SIMULATED",
+      "name": "面部离开画面时提示并回到待机",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "举起双手，和恐龙打个招呼吧",
+      "id": "F4",
+      "inputSource": "SIMULATED",
+      "name": "手部离开画面时给出提示",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "",
+      "id": "F5",
+      "inputSource": "SIMULATED",
+      "name": "连续空帧不崩溃且姿态稳定",
+      "passed": true
+    },
+    {
+      "category": "异常场景",
+      "detail": "无法加载模型 DoesNotExist.glb：模型缺失或损坏",
+      "id": "F6",
+      "inputSource": "SIMULATED",
+      "name": "模型缺失时给出错误而不是崩溃",
+      "passed": true
+    },
+    {
+      "category": "真实 Vision（静态照片）",
+      "detail": "bbox=0.84x1.04 jaw=0.14 blinkL=0.00 blinkR=0.00 brow=0.00/0.27 yaw=-0.79 pitch=0.00",
+      "id": "G1",
+      "inputSource": "REAL-VISION",
+      "name": "真实人脸照片检测到面部并提取关键点",
+      "passed": true
+    },
+    {
+      "category": "真实 Vision（静态照片）",
+      "detail": "照片中头部朝图像右侧 → 视图空间 yaw=-0.79（应为负）",
+      "id": "G1b",
+      "inputSource": "REAL-VISION",
+      "name": "头部朝向符号与镜像视图空间一致",
+      "passed": true
+    },
+    {
+      "category": "真实 Vision（静态照片）",
+      "detail": "face=true hands=3",
+      "id": "G2",
+      "inputSource": "REAL-VISION",
+      "name": "真实挥手照片同时检测到面部与手部",
+      "passed": true
+    },
+    {
+      "category": "真实 Vision（静态照片）",
+      "detail": "side=right pos=(0.78,0.77) openness=0.72",
+      "id": "G3",
+      "inputSource": "REAL-VISION",
+      "name": "手部指标落在合理范围",
+      "passed": true
+    },
+    {
+      "category": "真实 Vision（静态照片）",
+      "detail": "face=false hands=0",
+      "id": "G4",
+      "inputSource": "REAL-VISION",
+      "name": "恐龙渲染图不会被误检为面部或手部",
+      "passed": true
+    },
+    {
+      "category": "渲染",
+      "detail": "采样到 13655 种颜色",
+      "id": "H1",
+      "inputSource": "SIMULATED",
+      "name": "互动画面可离屏渲染且内容非空",
+      "passed": true
+    },
+    {
+      "category": "渲染",
+      "detail": "见 e2e-output/stage-*.png",
+      "id": "H2",
+      "inputSource": "SIMULATED",
+      "name": "30 种恐龙的互动画面均已渲染",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slots=0 rig=gen-trex slots占用=[0]",
+      "id": "I1",
+      "inputSource": "SIMULATED",
+      "name": "无人时舞台仅有所选恐龙待机",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slots=0#gen-trex",
+      "id": "I2",
+      "inputSource": "SIMULATED",
+      "name": "单人占用中心槽并获得用户所选恐龙",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "jaw y 2.015 → 1.855",
+      "id": "I2b",
+      "inputSource": "SIMULATED",
+      "name": "单人张嘴驱动所选恐龙下颌",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slots=0#gen-trex,1#gen-kentrosaurus",
+      "id": "I3",
+      "inputSource": "SIMULATED",
+      "name": "双人时第二人获得随机恐龙并占侧槽",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slot0 腿摆 24.0°，slot1 腿摆 0.0°（停走）、张嘴位移 0.176",
+      "id": "I3b",
+      "inputSource": "SIMULATED",
+      "name": "各恐龙只跟随自己的人物动作（走路/停走/张嘴）",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slots=0#gen-trex,1#gen-corythosaurus,2#gen-baryonyx",
+      "id": "I4",
+      "inputSource": "SIMULATED",
+      "name": "三人时三只恐龙各占一个槽位",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "x=0.00,-1.42,1.42",
+      "id": "I4b",
+      "inputSource": "SIMULATED",
+      "name": "三只恐龙位于不同位置",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "slots=3 tracked=4",
+      "id": "I5",
+      "inputSource": "SIMULATED",
+      "name": "第四人不新增恐龙（三只为上限）",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "species 变体 1 种，slot 变体 1 种",
+      "id": "I6",
+      "inputSource": "SIMULATED",
+      "name": "300 帧抖动下人物与恐龙的对应关系稳定",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "遮挡期间 slots=2, species gen-amargasaurus → gen-amargasaurus",
+      "id": "I7",
+      "inputSource": "SIMULATED",
+      "name": "短暂遮挡（0.5 s）不丢失人物与恐龙",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "离开后 slots=1，新人加入后 slots=2",
+      "id": "I8",
+      "inputSource": "SIMULATED",
+      "name": "离开超过 1.2 s 后槽位释放",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "在场 gen-trex → 新 gen-kentrosaurus",
+      "id": "I8b",
+      "inputSource": "SIMULATED",
+      "name": "新人获得随机恐龙（与在场恐龙不同）",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "Δy=0.177,0.129,0.126",
+      "id": "I9",
+      "inputSource": "SIMULATED",
+      "name": "三人同时张嘴，三只恐龙下颌同时张开",
+      "passed": true
+    },
+    {
+      "category": "多人互动",
+      "detail": "Δ3D=1.02,1.08,2.04",
+      "id": "I9b",
+      "inputSource": "SIMULATED",
+      "name": "三人同时挥手，三只恐龙前肢同时抬起",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "closedQuiet=true firedOnce=true heldQuiet=true",
+      "id": "J1",
+      "inputSource": "SIMULATED",
+      "name": "闭嘴安静、张嘴瞬间触发一次",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "refire=true",
+      "id": "J2",
+      "inputSource": "SIMULATED",
+      "name": "再次由闭转张重新触发",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "4 s 内触发 6 次",
+      "id": "J1b",
+      "inputSource": "SIMULATED",
+      "name": "快速开合受冷却限制（≤ 4 s / 0.45 s ≈ 9 次）",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "r0=Optional((delay: 0.0, volume: 1.0)) r1=Optional((delay: 0.0, volume: 0.65)) r2=Optional((delay: 0.2, volume: 0.65))",
+      "id": "J3",
+      "inputSource": "SIMULATED",
+      "name": "并发调度：最多两个立即播放，超出延迟且音量衰减",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "dropped=nil",
+      "id": "J3b",
+      "inputSource": "SIMULATED",
+      "name": "多次延迟后仍满载则丢弃",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "持嘴期间 1 次，总计 2 次（trex 2）",
+      "id": "J4",
+      "inputSource": "SIMULATED",
+      "name": "端到端：闭→张触发对应音色，持续张嘴不重复",
+      "passed": true
+    },
+    {
+      "category": "恐龙音效",
+      "detail": "共 2 次（立即 1，衰减 0.65）",
+      "id": "J5",
+      "inputSource": "SIMULATED",
+      "name": "三人同时张嘴：立即播放 ≤ 2，后续播放被延迟且衰减",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "faces=3 points=[29, 29, 29]",
+      "id": "K1",
+      "inputSource": "SIMULATED",
+      "name": "多人帧携带面部关键点（每人 ≥ 25 点）",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "bodies=3 joints=[6, 6, 6]",
+      "id": "K2",
+      "inputSource": "SIMULATED",
+      "name": "多人帧携带身体关节（每人 ≥ 6 点）",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "有人=Optional(3) 清空后=Optional(0)",
+      "id": "K3",
+      "inputSource": "SIMULATED",
+      "name": "画面清空后关键点来源同步清空（人物离开立即消失）",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "bl=(-33.33,150.00) tr=(233.33,0.00) c=(100.00,75.00)",
+      "id": "K4",
+      "inputSource": "SIMULATED",
+      "name": "预览坐标映射（aspectFill）角点与中心精确",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "rect=(73.3,45.0 53.3×30.0)",
+      "id": "K4b",
+      "inputSource": "SIMULATED",
+      "name": "矩形映射保持正立不翻转",
+      "passed": true
+    },
+    {
+      "category": "关键点",
+      "detail": "faces=2 bodies=2 hands=1",
+      "id": "K5",
+      "inputSource": "SIMULATED",
+      "name": "演示模式（多人模拟）产出与人脸检测同构的帧",
+      "passed": true
+    },
+    {
+      "category": "自由旋转",
+      "detail": "yaw 累计 6.70 rad",
+      "id": "L1",
+      "inputSource": "SIMULATED",
+      "name": "水平拖拽可 360° 自由旋转（无钳制）",
+      "passed": true
+    },
+    {
+      "category": "自由旋转",
+      "detail": "holder yaw 6.70 rad",
+      "id": "L1b",
+      "inputSource": "SIMULATED",
+      "name": "恐龙组节点朝向随拖拽变化",
+      "passed": true
+    },
+    {
+      "category": "自由旋转",
+      "detail": "elevation 1.05 rad（上限 1.05）",
+      "id": "L2",
+      "inputSource": "SIMULATED",
+      "name": "垂直拖拽调整相机俯仰且被限幅",
+      "passed": true
+    },
+    {
+      "category": "自由旋转",
+      "detail": "相机 y=7.07",
+      "id": "L2b",
+      "inputSource": "SIMULATED",
+      "name": "俯仰抬高相机视点",
+      "passed": true
+    },
+    {
+      "category": "自由旋转",
+      "detail": "yaw=0.000 elev=0.000 zoom=1.00 camY=1.35",
+      "id": "L3",
+      "inputSource": "SIMULATED",
+      "name": "重置按钮同时复位缩放与旋转",
+      "passed": true
+    },
+    {
+      "category": "走路循环",
+      "detail": "1/4 步内腿位移 0.264",
+      "id": "W1",
+      "inputSource": "SIMULATED",
+      "name": "无人时恐龙默认原地踏步（腿部持续摆动）",
+      "passed": true
+    },
+    {
+      "category": "走路循环",
+      "detail": "抬手期间腿位移 0.0059，walkStrength=0.00",
+      "id": "W2",
+      "inputSource": "SIMULATED",
+      "name": "举手时走路停止、双脚站稳",
+      "passed": true
+    },
+    {
+      "category": "走路循环",
+      "detail": "胸线挥手 walkStrength=0.00",
+      "id": "W2b",
+      "inputSource": "SIMULATED",
+      "name": "胸线高度的挥手同样停走",
+      "passed": true
+    },
+    {
+      "category": "走路循环",
+      "detail": "放手后腿位移 0.142，walkStrength=1.00",
+      "id": "W3",
+      "inputSource": "SIMULATED",
+      "name": "放下手后恢复走路",
+      "passed": true
+    },
+    {
+      "category": "动作",
+      "detail": "前肢横移 0.347，开口比例 0.954",
+      "id": "S1",
+      "inputSource": "SIMULATED",
+      "name": "大幅挥手、张嘴",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S2",
+      "inputSource": "SIMULATED",
+      "name": "左侧挥手下雨",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S3",
+      "inputSource": "SIMULATED",
+      "name": "右侧挥手下雪",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S4",
+      "inputSource": "SIMULATED",
+      "name": "快速合掌触发烟花",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S5",
+      "inputSource": "SIMULATED",
+      "name": "胸前张开与握拳切换体型，镜头焦距不变",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S6",
+      "inputSource": "SIMULATED",
+      "name": "左手举拳触发泡泡",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S7",
+      "inputSource": "SIMULATED",
+      "name": "双手交叉触发花瓣，遮挡时不误判合掌",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S8",
+      "inputSource": "SIMULATED",
+      "name": "右手举拳召唤访客",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "抖动 0.000，短暂偏移 0.000，转身 1.419，停稳 1.529 rad",
+      "id": "S9",
+      "inputSource": "SIMULATED",
+      "name": "双手转身排除抖动和瞬时偏转，放手停稳",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "meadow → ocean → savanna → ice → meadow",
+      "id": "S10",
+      "inputSource": "SIMULATED",
+      "name": "四季循环、关闭后停留在当前场景",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S11",
+      "inputSource": "SIMULATED",
+      "name": "清场、关闭提示与访客异步取消",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S12",
+      "inputSource": "SIMULATED",
+      "name": "左掌右拳平滑转一圈后停住",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "高度 0.556",
+      "id": "S13",
+      "inputSource": "SIMULATED",
+      "name": "两次轻点头唤起弹跳，落地复位",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S14",
+      "inputSource": "SIMULATED",
+      "name": "笑容触发八拍舞，结束后站回原位",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S15",
+      "inputSource": "SIMULATED",
+      "name": "双手比 V 触发爱心，单手拍照不误触",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S16",
+      "inputSource": "SIMULATED",
+      "name": "双拳起跳，左拳右掌跳舞",
+      "passed": true
+    },
+    {
+      "category": "互动",
+      "detail": "",
+      "id": "S17",
+      "inputSource": "SIMULATED",
+      "name": "一手比 V 一手张开进入圣诞小镇，离开清除礼物和灯串",
+      "passed": true
+    },
+    {
+      "category": "圣诞",
+      "detail": "捕捉 接住礼物，提示 接住礼物，高度 0.56775194",
+      "id": "S18",
+      "inputSource": "SIMULATED",
+      "name": "掌心接礼，握拳无效，保持不动不重复领取",
+      "passed": true
+    },
+    {
+      "category": "圣诞",
+      "detail": "",
+      "id": "S19",
+      "inputSource": "SIMULATED",
+      "name": "点击第二份转圈，第三份召唤四位戴帽访客共舞，预览中禁用",
+      "passed": true
+    },
+    {
+      "category": "圣诞",
+      "detail": "",
+      "id": "S20",
+      "inputSource": "SIMULATED",
+      "name": "换景收回帽子、礼盒和计数",
+      "passed": true
+    }
+  ],
+  "total": 101
+}

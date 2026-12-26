@@ -1,0 +1,285 @@
+{
+  "failed": 0,
+  "generatedAt": "2026-12-19T02:17:35Z",
+  "note": "PASS 项均为实际执行的断言；NOT_RUN 项已列出阻塞条件，未计入通过。模拟输入与脚本化摄像头状态不等于真实摄像头验证。",
+  "notRun": 3,
+  "passed": 31,
+  "platform": "macOS Version 15.5 (Build 24F74)；iOS 18.6 Simulator 运行时已安装",
+  "results": [
+    {
+      "category": "布局",
+      "detail": "iPhone 390×844 / 844×390；iPad 1024×1366 / 1366×1024；分屏 360×1024",
+      "id": "A1",
+      "inputSource": "SIMULATED",
+      "name": "iPhone 竖/横屏与 iPad 竖/横屏的尺寸类别判定正确",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "iPhone竖 3 / 横 5 / iPad竖 6 / 横 9",
+      "id": "A2",
+      "inputSource": "SIMULATED",
+      "name": "自适应网格列数随宽度与设备变化",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "卡片宽度 93/120、画中画 110×82/160×120、控件 38/44 pt",
+      "id": "A3",
+      "inputSource": "SIMULATED",
+      "name": "卡片高度、画中画尺寸、圆形控件尺寸按紧凑度区分",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "0.462 / 2.164 / 0.750",
+      "id": "A4",
+      "inputSource": "SIMULATED",
+      "name": "舞台宽高比覆盖竖屏(<1)、横屏(>1)、iPad(≈0.75)",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "30.0° → 竖屏 61.2° → 横屏 30.0°",
+      "id": "A5",
+      "inputSource": "PURE-FUNCTION",
+      "name": "窄屏放宽相机 FOV 以保持恐龙完整入镜，宽屏恢复 30°",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "iPhone 11.7%（旧版 30.8%）/ iPad 7.3%",
+      "id": "A6",
+      "inputSource": "PURE-FUNCTION",
+      "name": "HUD 遮挡比例：iPhone < 15%、iPad < 10%，且比旧版减少一半以上",
+      "status": "PASS"
+    },
+    {
+      "category": "布局",
+      "detail": "横屏 12.8%",
+      "id": "A7",
+      "inputSource": "PURE-FUNCTION",
+      "name": "横屏下 HUD 仍保持紧凑（< 25%）",
+      "status": "PASS"
+    },
+    {
+      "category": "摄像头方向",
+      "detail": "",
+      "id": "B1",
+      "inputSource": "PURE-FUNCTION",
+      "name": "前后镜头使用相同的自拍预览，采集帧旋正，Vision 只翻转一次",
+      "status": "PASS"
+    },
+    {
+      "category": "摄像头方向",
+      "detail": "",
+      "id": "B2",
+      "inputSource": "PURE-FUNCTION",
+      "name": "界面方向映射到同名采集方向，包括两个横屏方向",
+      "status": "PASS"
+    },
+    {
+      "category": "权限",
+      "detail": "",
+      "id": "B3",
+      "inputSource": "PURE-FUNCTION",
+      "name": "拒绝/受限时提供「打开设置+重试+演示模式」",
+      "status": "PASS"
+    },
+    {
+      "category": "权限",
+      "detail": "",
+      "id": "B4",
+      "inputSource": "PURE-FUNCTION",
+      "name": "不可用时只提供重试，正常状态无恢复入口",
+      "status": "PASS"
+    },
+    {
+      "category": "权限",
+      "detail": "",
+      "id": "B5",
+      "inputSource": "PURE-FUNCTION",
+      "name": "前台恢复时需重新校验授权（应对运行中撤销权限）",
+      "status": "PASS"
+    },
+    {
+      "category": "状态机",
+      "detail": "30 项",
+      "id": "C1",
+      "inputSource": "SIMULATED",
+      "name": "共享 ViewModel 启动处于选择界面，目录 30 项",
+      "status": "PASS"
+    },
+    {
+      "category": "状态机",
+      "detail": "",
+      "id": "C2",
+      "inputSource": "SIMULATED",
+      "name": "选择后进入互动、模型上台、背景分配",
+      "status": "PASS"
+    },
+    {
+      "category": "异常场景",
+      "detail": "未获得摄像头权限。请在「系统设置 › 隐私与安全性 › 摄像头」中允许 HiDinosaur。",
+      "id": "C3",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "权限拒绝时给出明确提示且不崩溃",
+      "status": "PASS"
+    },
+    {
+      "category": "演示模式",
+      "detail": "",
+      "id": "C4",
+      "inputSource": "SIMULATED",
+      "name": "演示模式可替代摄像头驱动",
+      "status": "PASS"
+    },
+    {
+      "category": "异常场景",
+      "detail": "before=live after=none",
+      "id": "C5",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "运行中权限撤销后清除 live 态并显示权限提示",
+      "status": "PASS"
+    },
+    {
+      "category": "触控交互",
+      "detail": "zoom=2.00 yaw=3.20",
+      "id": "C6",
+      "inputSource": "SIMULATED",
+      "name": "捏合缩放钳制在 0.5–3.0 且重置复位缩放与旋转",
+      "status": "PASS"
+    },
+    {
+      "category": "状态机",
+      "detail": "",
+      "id": "C7",
+      "inputSource": "SIMULATED",
+      "name": "返回选择清空舞台与背景",
+      "status": "PASS"
+    },
+    {
+      "category": "状态机",
+      "detail": "",
+      "id": "C8",
+      "inputSource": "SIMULATED",
+      "name": "切换恐龙后背景重新随机且不重复",
+      "status": "PASS"
+    },
+    {
+      "category": "生命周期",
+      "detail": "",
+      "id": "C9",
+      "inputSource": "PURE-FUNCTION",
+      "name": "后台停止采集、前台恢复",
+      "status": "PASS"
+    },
+    {
+      "category": "多人互动",
+      "detail": "两人 2 / 三人 3 / 物种 3",
+      "id": "C10",
+      "inputSource": "SIMULATED",
+      "name": "两人/三人均占满对应槽位且物种不重复",
+      "status": "PASS"
+    },
+    {
+      "category": "关键点",
+      "detail": "画中画 120×90 中心点有效",
+      "id": "C11",
+      "inputSource": "PURE-FUNCTION",
+      "name": "关键点坐标映射在 iOS 画中画尺寸下保持有效",
+      "status": "PASS"
+    },
+    {
+      "category": "平台适配",
+      "detail": "PNG 53751 bytes, 320×200",
+      "id": "D1",
+      "inputSource": "PURE-FUNCTION",
+      "name": "背景绘制与 PNG/CGImage 编码链路可用",
+      "status": "PASS"
+    },
+    {
+      "category": "平台适配",
+      "detail": "53751 bytes",
+      "id": "D2",
+      "inputSource": "PURE-FUNCTION",
+      "name": "离屏图像写入 PNG 文件成功",
+      "status": "PASS"
+    },
+    {
+      "category": "资源",
+      "detail": "缺失模型 0 / 缺失音效 0",
+      "id": "D3",
+      "inputSource": "PURE-FUNCTION",
+      "name": "30 个模型与 30 种音效均可定位（与 iOS bundle 同源）",
+      "status": "PASS"
+    },
+    {
+      "category": "交付物",
+      "detail": "方向 4、设备 [1, 2]、最低 iOS 16.0",
+      "id": "E1",
+      "inputSource": "ARTIFACT",
+      "name": "Info.plist 声明相机、相册、语音和麦克风权限、四方向、iPhone+iPad",
+      "status": "PASS"
+    },
+    {
+      "category": "交付物",
+      "detail": "ModelsHD 30 glb / Sounds 54 音频",
+      "id": "E2",
+      "inputSource": "ARTIFACT",
+      "name": "模拟器 .app 内含完整模型、音效与可执行文件",
+      "status": "PASS"
+    },
+    {
+      "category": "交付物",
+      "detail": "报告 ios-autotest-iphone-report.json：38 通过 / 0 失败 / 共 38 项",
+      "id": "E4-iPhone",
+      "inputSource": "SIMULATOR-RUNTIME",
+      "name": "iPhone 模拟器应用实例 e2e 报告：38 项全部通过",
+      "status": "PASS"
+    },
+    {
+      "category": "交付物",
+      "detail": "报告 ios-autotest-ipad-report.json：38 通过 / 0 失败 / 共 38 项",
+      "id": "E4-iPad",
+      "inputSource": "SIMULATOR-RUNTIME",
+      "name": "iPad 模拟器应用实例 e2e 报告：38 项全部通过",
+      "status": "PASS"
+    },
+    {
+      "category": "交付物",
+      "detail": "设备：iphone / ipad，失败 0",
+      "id": "E5",
+      "inputSource": "SIMULATOR-RUNTIME",
+      "name": "iPhone / iPad 模拟器 UI 测试（点击、导航、四方向旋转）均通过",
+      "status": "PASS"
+    },
+    {
+      "category": "未运行",
+      "detail": "本次使用模拟器验证，不涉及真机部署",
+      "id": "N1",
+      "inputSource": "NONE",
+      "name": "iPhone / iPad 真机安装与真机触控实测",
+      "status": "NOT_RUN"
+    },
+    {
+      "category": "未运行",
+      "detail": "测试使用脚本化摄像头和模拟输入",
+      "id": "N2",
+      "inputSource": "NONE",
+      "name": "真实摄像头人脸/手部追踪与系统权限弹窗",
+      "status": "NOT_RUN"
+    },
+    {
+      "category": "未运行",
+      "detail": "本次生成未签名的设备构建",
+      "id": "N3",
+      "inputSource": "NONE",
+      "name": "签名可安装 ipa 的安装验证",
+      "status": "NOT_RUN"
+    }
+  ],
+  "subject": "iOS 平台适配策略 + 共享 AppController/AppViewModel + 已构建 .app + 模拟器 e2e 证据",
+  "toolchain": "Xcode 16.4 / Swift 6.1.2",
+  "total": 34
+}

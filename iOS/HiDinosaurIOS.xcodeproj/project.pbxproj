@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		029CE3B965A5D070290539D9 /* MotionBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EB41BF2770900EE3F015417 /* MotionBadge.swift */; };
+		040377E6FE32C5028441C6BE /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D69AB68E8BEDB9EE8F41A64 /* AppViewModel.swift */; };
+		0873C8EB5370FD6CC6671FDA /* IOSAdaptation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B12898D46D64F34DF8545BDE /* IOSAdaptation.swift */; };
+		10E5C7FE25A4D34B862FB42B /* PersonTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869C50514530FFAD9D2412C4 /* PersonTracker.swift */; };
+		13338B61F63AEF01D387588B /* MockTrackingSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 314BB8E541B0119094EA59DF /* MockTrackingSource.swift */; };
+		16B36668D6243E9C322D59A1 /* CameraConnectionConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0764408D6D8E51684A36283 /* CameraConnectionConfigurator.swift */; };
+		17B19D8A6785D2123AE06A69 /* SantaHat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2A1C2D8EF9251083FD97D0 /* SantaHat.swift */; };
+		1A610068F926399ECA9985A7 /* IOSViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72A5FD70D021F49488EF9CB5 /* IOSViews.swift */; };
+		1DB120040D09FC1B2E095693 /* Playbook.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65BD13211701F0D16362551 /* Playbook.swift */; };
+		27CECE1F868C42608D225410 /* DinosaurCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92292EEDB9615E3F8B19B1CA /* DinosaurCatalog.swift */; };
+		33AFF04A0903BBF4DA81C1D7 /* CameraTrackingSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9705A63C0CE65D4DDEBA6C38 /* CameraTrackingSource.swift */; };
+		36B725FBF45B1852AC59F565 /* TrackingDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A48A263FA98190038A58B153 /* TrackingDiagnostics.swift */; };
+		4303DBC5E8FC127A9381E65D /* OneEuroFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234B8CA4F16EA3B70FB3546A /* OneEuroFilter.swift */; };
+		432EB44A4AD20BFD3BCDFA76 /* RegionRigBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1112BA01787ADEBEF21E8675 /* RegionRigBuilder.swift */; };
+		474368DB3D9343AE943190AD /* DinosaurRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97CA6B3A1F9108A2B8F6255 /* DinosaurRig.swift */; };
+		48A712762049C380D51C9DD8 /* RoarAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8534DAD14333106EE5551DAD /* RoarAudio.swift */; };
+		4D6722C76600E3C91B43CDF9 /* ResourceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A59B7251129B96C80006CE21 /* ResourceLocator.swift */; };
+		50DA4C03CA245F3589AE073E /* Island.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF49DC29A9A0AFEF51E66D8 /* Island.swift */; };
+		588AD91BE63DB728C2971B97 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 956F1056C4FD99FFA951E366 /* Assets.xcassets */; };
+		5F6F16BA96F44B2F15B12888 /* BonePose.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE02CBF414A5A6EF82949BE /* BonePose.swift */; };
+		69631D014F04306567A46C50 /* PoseMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A759324EBEAE163376B3C92 /* PoseMapper.swift */; };
+		69DE9F0B6875D87FB5E6C47D /* PlatformSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 879D2068C164DF0543F2AC4A /* PlatformSupport.swift */; };
+		6D3E5A146AEAFC629AF2E9B6 /* BackgroundFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A641A0CC7FDCC2370F4F93A /* BackgroundFactory.swift */; };
+		703BC6D7F720138424A293BD /* StageEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870BED4AB78CFFD4E0EBAE2A /* StageEffects.swift */; };
+		70C98777941A6DA99E69F923 /* StageGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF24D06125A9E68EBF82E905 /* StageGesture.swift */; };
+		73C65026C77DC1185EFF3C76 /* Skinning.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05C17549ED183762C4A9E79 /* Skinning.swift */; };
+		745C24174423CA124A0D57F5 /* MandarinListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554C5A5C19808059A4BC5831 /* MandarinListener.swift */; };
+		78C9E68A85D457507BE3E7BB /* StageChecks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 624C24A4754BFCF56E5C9215 /* StageChecks.swift */; };
+		7A5B76131D3F2ABA7056DC2E /* IOSAutotest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6E7DB51A35033562ED2D04D /* IOSAutotest.swift */; };
+		7E0813F2A29870D89908FC7A /* GeneratedRigBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B30ADCC680931A2A9253286 /* GeneratedRigBuilder.swift */; };
+		8871BED09BCAFCBF8563A104 /* StageScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB62F7E323B239FBD411C8A /* StageScene.swift */; };
+		8941D1B6980C748D43CDD40D /* MeshParts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004640108555DE12283BEFDC /* MeshParts.swift */; };
+		8F14C92F9D0CE3E815264377 /* GLTFLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34135D5F871CDB55DA96F82 /* GLTFLoader.swift */; };
+		B7B6AC8430FCB3DB783B6C43 /* PhotoAlbum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC490450B2A4A95C1933F11 /* PhotoAlbum.swift */; };
+		BB04D9175A9FD737CD248520 /* AVSafety.m in Sources */ = {isa = PBXBuildFile; fileRef = F176C947CA5D1A137AF27B31 /* AVSafety.m */; };
+		BCB98C57710E5BC638A093FB /* ScriptedCameraSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0419FF16F5158C9F228CD41 /* ScriptedCameraSource.swift */; };
+		C141EF790569933E614BB3BE /* RigBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DCD1912A6690439E94E29EB /* RigBuilder.swift */; };
+		C7962701E56C77F2A38328C3 /* HiDinosaurIOSUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D0F3EC0644BAC133718298 /* HiDinosaurIOSUITests.swift */; };
+		CA7836076CE0E6CB393653BD /* HolidayLights.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC91B9AD1F05B404642C41D /* HolidayLights.swift */; };
+		CE1A65AF8313BE1BA48C5E9F /* HiDinosaurIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643A7ACD7361D91497BDDC32 /* HiDinosaurIOSApp.swift */; };
+		D6A5877481DD7410B0529EC5 /* VisionTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9151219244D5DCE6FB71148 /* VisionTracker.swift */; };
+		D6D7B429C999C878C04DF88F /* VoiceCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305E9CD6CE7A374935C228D5 /* VoiceCommand.swift */; };
+		DAD8FAD25CE09D59A15B8EFB /* IOSDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = B47AA6CF3824A4A489B69315 /* IOSDesign.swift */; };
+		E41B9D3DDFA4A9E122C75C5C /* TrackingTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB304B3C6AC3A01E262C3D3 /* TrackingTypes.swift */; };
+		F35997365894417A990E0CB6 /* OffscreenRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E11B13B906C358E5307C08E /* OffscreenRenderer.swift */; };
+		F51D76A743B0542CCA0CF986 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED17DCE27E3AB912EC223C3 /* AppController.swift */; };
+		F5B95A5631AD3CC981850A94 /* PreviewGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0B0C0493E1EB130C890461 /* PreviewGeometry.swift */; };
+		F695EBFDE7B7DBC9D4C23923 /* ExpressionExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE05EDA34EDB1E708157D3B9 /* ExpressionExtractor.swift */; };
+		FA1DED5B017E3A1F0575C153 /* IOSRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F656CA3229FF2A1052258F26 /* IOSRootView.swift */; };
+		FAF47FE75C55326BF218AF3B /* LatencyCompensator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2A966350EF4CBB80A629A6A /* LatencyCompensator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6F16EC86AF5FB5C2DB5A0007 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 571A803A2F415FF38A89FAA2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6302C4190867BB30AA037856;
+			remoteInfo = HiDinosaurIOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		004640108555DE12283BEFDC /* MeshParts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshParts.swift; sourceTree = "<group>"; };
+		023893743059E01AE3EA766F /* HiDinosaur.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HiDinosaur.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A641A0CC7FDCC2370F4F93A /* BackgroundFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundFactory.swift; sourceTree = "<group>"; };
+		0B30ADCC680931A2A9253286 /* GeneratedRigBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratedRigBuilder.swift; sourceTree = "<group>"; };
+		0B39BA5311F65C941DBF7F03 /* AVSafety.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AVSafety.h; sourceTree = "<group>"; };
+		0BF49DC29A9A0AFEF51E66D8 /* Island.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Island.swift; sourceTree = "<group>"; };
+		0EE02CBF414A5A6EF82949BE /* BonePose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonePose.swift; sourceTree = "<group>"; };
+		1112BA01787ADEBEF21E8675 /* RegionRigBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionRigBuilder.swift; sourceTree = "<group>"; };
+		1DCD1912A6690439E94E29EB /* RigBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RigBuilder.swift; sourceTree = "<group>"; };
+		234B8CA4F16EA3B70FB3546A /* OneEuroFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneEuroFilter.swift; sourceTree = "<group>"; };
+		2EB41BF2770900EE3F015417 /* MotionBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionBadge.swift; sourceTree = "<group>"; };
+		2FB304B3C6AC3A01E262C3D3 /* TrackingTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingTypes.swift; sourceTree = "<group>"; };
+		305E9CD6CE7A374935C228D5 /* VoiceCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCommand.swift; sourceTree = "<group>"; };
+		314BB8E541B0119094EA59DF /* MockTrackingSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockTrackingSource.swift; sourceTree = "<group>"; };
+		3BC490450B2A4A95C1933F11 /* PhotoAlbum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAlbum.swift; sourceTree = "<group>"; };
+		3ED17DCE27E3AB912EC223C3 /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		554C5A5C19808059A4BC5831 /* MandarinListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MandarinListener.swift; sourceTree = "<group>"; };
+		5D69AB68E8BEDB9EE8F41A64 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		624C24A4754BFCF56E5C9215 /* StageChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageChecks.swift; sourceTree = "<group>"; };
+		643A7ACD7361D91497BDDC32 /* HiDinosaurIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiDinosaurIOSApp.swift; sourceTree = "<group>"; };
+		6EB62F7E323B239FBD411C8A /* StageScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageScene.swift; sourceTree = "<group>"; };
+		72A5FD70D021F49488EF9CB5 /* IOSViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSViews.swift; sourceTree = "<group>"; };
+		7E11B13B906C358E5307C08E /* OffscreenRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OffscreenRenderer.swift; sourceTree = "<group>"; };
+		840BEFDE5ECB68BED006B526 /* BridgingHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BridgingHeader.h; sourceTree = "<group>"; };
+		8534DAD14333106EE5551DAD /* RoarAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoarAudio.swift; sourceTree = "<group>"; };
+		869C50514530FFAD9D2412C4 /* PersonTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonTracker.swift; sourceTree = "<group>"; };
+		870BED4AB78CFFD4E0EBAE2A /* StageEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageEffects.swift; sourceTree = "<group>"; };
+		879D2068C164DF0543F2AC4A /* PlatformSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformSupport.swift; sourceTree = "<group>"; };
+		8A759324EBEAE163376B3C92 /* PoseMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseMapper.swift; sourceTree = "<group>"; };
+		92292EEDB9615E3F8B19B1CA /* DinosaurCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinosaurCatalog.swift; sourceTree = "<group>"; };
+		956F1056C4FD99FFA951E366 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9705A63C0CE65D4DDEBA6C38 /* CameraTrackingSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTrackingSource.swift; sourceTree = "<group>"; };
+		9B2A1C2D8EF9251083FD97D0 /* SantaHat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SantaHat.swift; sourceTree = "<group>"; };
+		A0764408D6D8E51684A36283 /* CameraConnectionConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraConnectionConfigurator.swift; sourceTree = "<group>"; };
+		A34135D5F871CDB55DA96F82 /* GLTFLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GLTFLoader.swift; sourceTree = "<group>"; };
+		A48A263FA98190038A58B153 /* TrackingDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingDiagnostics.swift; sourceTree = "<group>"; };
+		A59B7251129B96C80006CE21 /* ResourceLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceLocator.swift; sourceTree = "<group>"; };
+		A6E7DB51A35033562ED2D04D /* IOSAutotest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSAutotest.swift; sourceTree = "<group>"; };
+		A9151219244D5DCE6FB71148 /* VisionTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionTracker.swift; sourceTree = "<group>"; };
+		AE05EDA34EDB1E708157D3B9 /* ExpressionExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpressionExtractor.swift; sourceTree = "<group>"; };
+		B12898D46D64F34DF8545BDE /* IOSAdaptation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSAdaptation.swift; sourceTree = "<group>"; };
+		B1992AC5C40DB66166F4E4B3 /* HiDinosaurIOSUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HiDinosaurIOSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B47AA6CF3824A4A489B69315 /* IOSDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSDesign.swift; sourceTree = "<group>"; };
+		C5D0F3EC0644BAC133718298 /* HiDinosaurIOSUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiDinosaurIOSUITests.swift; sourceTree = "<group>"; };
+		CF24D06125A9E68EBF82E905 /* StageGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageGesture.swift; sourceTree = "<group>"; };
+		D2A966350EF4CBB80A629A6A /* LatencyCompensator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatencyCompensator.swift; sourceTree = "<group>"; };
+		D97CA6B3A1F9108A2B8F6255 /* DinosaurRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DinosaurRig.swift; sourceTree = "<group>"; };
+		E0419FF16F5158C9F228CD41 /* ScriptedCameraSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptedCameraSource.swift; sourceTree = "<group>"; };
+		E05C17549ED183762C4A9E79 /* Skinning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Skinning.swift; sourceTree = "<group>"; };
+		E65BD13211701F0D16362551 /* Playbook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playbook.swift; sourceTree = "<group>"; };
+		EAC91B9AD1F05B404642C41D /* HolidayLights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HolidayLights.swift; sourceTree = "<group>"; };
+		ED0B0C0493E1EB130C890461 /* PreviewGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewGeometry.swift; sourceTree = "<group>"; };
+		F176C947CA5D1A137AF27B31 /* AVSafety.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AVSafety.m; sourceTree = "<group>"; };
+		F656CA3229FF2A1052258F26 /* IOSRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSRootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0636BDDA0C9711245968D137 /* HiDinosaurAVSafety */ = {
+			isa = PBXGroup;
+			children = (
+				4EE067169953FAB121921645 /* include */,
+				F176C947CA5D1A137AF27B31 /* AVSafety.m */,
+			);
+			path = HiDinosaurAVSafety;
+			sourceTree = "<group>";
+		};
+		1C42E7955F6A6C37EE27E4C3 /* GLTF */ = {
+			isa = PBXGroup;
+			children = (
+				A34135D5F871CDB55DA96F82 /* GLTFLoader.swift */,
+			);
+			path = GLTF;
+			sourceTree = "<group>";
+		};
+		1D0F37215F05A4C98C677B30 /* Dinosaurs */ = {
+			isa = PBXGroup;
+			children = (
+				92292EEDB9615E3F8B19B1CA /* DinosaurCatalog.swift */,
+				D97CA6B3A1F9108A2B8F6255 /* DinosaurRig.swift */,
+				0B30ADCC680931A2A9253286 /* GeneratedRigBuilder.swift */,
+				004640108555DE12283BEFDC /* MeshParts.swift */,
+				1112BA01787ADEBEF21E8675 /* RegionRigBuilder.swift */,
+				1DCD1912A6690439E94E29EB /* RigBuilder.swift */,
+				9B2A1C2D8EF9251083FD97D0 /* SantaHat.swift */,
+				E05C17549ED183762C4A9E79 /* Skinning.swift */,
+			);
+			path = Dinosaurs;
+			sourceTree = "<group>";
+		};
+		35C7FC9E3E024FEB357949AA /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				AE05EDA34EDB1E708157D3B9 /* ExpressionExtractor.swift */,
+				D2A966350EF4CBB80A629A6A /* LatencyCompensator.swift */,
+				554C5A5C19808059A4BC5831 /* MandarinListener.swift */,
+				314BB8E541B0119094EA59DF /* MockTrackingSource.swift */,
+				234B8CA4F16EA3B70FB3546A /* OneEuroFilter.swift */,
+				869C50514530FFAD9D2412C4 /* PersonTracker.swift */,
+				8A759324EBEAE163376B3C92 /* PoseMapper.swift */,
+				CF24D06125A9E68EBF82E905 /* StageGesture.swift */,
+				2FB304B3C6AC3A01E262C3D3 /* TrackingTypes.swift */,
+				A9151219244D5DCE6FB71148 /* VisionTracker.swift */,
+				305E9CD6CE7A374935C228D5 /* VoiceCommand.swift */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+		3D2B5A23E665EAF4BC4A929A /* HiDinosaur */ = {
+			isa = PBXGroup;
+			children = (
+				9F4766E5050A245655AC82C5 /* Sources */,
+			);
+			name = HiDinosaur;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		3FB10EE667DDFF3C1AD1FE8C /* Stage */ = {
+			isa = PBXGroup;
+			children = (
+				0A641A0CC7FDCC2370F4F93A /* BackgroundFactory.swift */,
+				EAC91B9AD1F05B404642C41D /* HolidayLights.swift */,
+				870BED4AB78CFFD4E0EBAE2A /* StageEffects.swift */,
+				6EB62F7E323B239FBD411C8A /* StageScene.swift */,
+			);
+			path = Stage;
+			sourceTree = "<group>";
+		};
+		4EE067169953FAB121921645 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				0B39BA5311F65C941DBF7F03 /* AVSafety.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		5FCE0E7EBC6D4D4D8A303651 = {
+			isa = PBXGroup;
+			children = (
+				3D2B5A23E665EAF4BC4A929A /* HiDinosaur */,
+				B459D349092EDF257CE68E08 /* Sources */,
+				C5CF9F8CFF6489E9BC59068A /* UITests */,
+				728B026E8C3ACCF0BE09CFB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A0618732BE1F658886E5659 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A0764408D6D8E51684A36283 /* CameraConnectionConfigurator.swift */,
+				9705A63C0CE65D4DDEBA6C38 /* CameraTrackingSource.swift */,
+				E0419FF16F5158C9F228CD41 /* ScriptedCameraSource.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		728B026E8C3ACCF0BE09CFB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				023893743059E01AE3EA766F /* HiDinosaur.app */,
+				B1992AC5C40DB66166F4E4B3 /* HiDinosaurIOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		79AF6023CE63B58203FB3739 /* HiDinosaurCore */ = {
+			isa = PBXGroup;
+			children = (
+				9D64721F6B6DC67FEBC6BFD4 /* App */,
+				89129AC9D9C276FCBE74BCD1 /* Audio */,
+				6A0618732BE1F658886E5659 /* Camera */,
+				1D0F37215F05A4C98C677B30 /* Dinosaurs */,
+				1C42E7955F6A6C37EE27E4C3 /* GLTF */,
+				3FB10EE667DDFF3C1AD1FE8C /* Stage */,
+				AE1687A99762E08988702BEE /* Support */,
+				35C7FC9E3E024FEB357949AA /* Tracking */,
+			);
+			path = HiDinosaurCore;
+			sourceTree = "<group>";
+		};
+		89129AC9D9C276FCBE74BCD1 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				8534DAD14333106EE5551DAD /* RoarAudio.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		9D64721F6B6DC67FEBC6BFD4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3ED17DCE27E3AB912EC223C3 /* AppController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9F4766E5050A245655AC82C5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D14A91C090AD57E2398FA32D /* HiDinosaurAppShared */,
+				0636BDDA0C9711245968D137 /* HiDinosaurAVSafety */,
+				79AF6023CE63B58203FB3739 /* HiDinosaurCore */,
+				BB4EBC9DA9331F2637EB7981 /* HiDinosaurIOSAdaptation */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AE1687A99762E08988702BEE /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				0EE02CBF414A5A6EF82949BE /* BonePose.swift */,
+				7E11B13B906C358E5307C08E /* OffscreenRenderer.swift */,
+				879D2068C164DF0543F2AC4A /* PlatformSupport.swift */,
+				ED0B0C0493E1EB130C890461 /* PreviewGeometry.swift */,
+				A59B7251129B96C80006CE21 /* ResourceLocator.swift */,
+				A48A263FA98190038A58B153 /* TrackingDiagnostics.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		B459D349092EDF257CE68E08 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				956F1056C4FD99FFA951E366 /* Assets.xcassets */,
+				840BEFDE5ECB68BED006B526 /* BridgingHeader.h */,
+				643A7ACD7361D91497BDDC32 /* HiDinosaurIOSApp.swift */,
+				A6E7DB51A35033562ED2D04D /* IOSAutotest.swift */,
+				B47AA6CF3824A4A489B69315 /* IOSDesign.swift */,
+				F656CA3229FF2A1052258F26 /* IOSRootView.swift */,
+				72A5FD70D021F49488EF9CB5 /* IOSViews.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BB4EBC9DA9331F2637EB7981 /* HiDinosaurIOSAdaptation */ = {
+			isa = PBXGroup;
+			children = (
+				B12898D46D64F34DF8545BDE /* IOSAdaptation.swift */,
+			);
+			path = HiDinosaurIOSAdaptation;
+			sourceTree = "<group>";
+		};
+		C5CF9F8CFF6489E9BC59068A /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				C5D0F3EC0644BAC133718298 /* HiDinosaurIOSUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D14A91C090AD57E2398FA32D /* HiDinosaurAppShared */ = {
+			isa = PBXGroup;
+			children = (
+				5D69AB68E8BEDB9EE8F41A64 /* AppViewModel.swift */,
+				0BF49DC29A9A0AFEF51E66D8 /* Island.swift */,
+				2EB41BF2770900EE3F015417 /* MotionBadge.swift */,
+				3BC490450B2A4A95C1933F11 /* PhotoAlbum.swift */,
+				E65BD13211701F0D16362551 /* Playbook.swift */,
+				624C24A4754BFCF56E5C9215 /* StageChecks.swift */,
+			);
+			path = HiDinosaurAppShared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6302C4190867BB30AA037856 /* HiDinosaurIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDC09404C1A9CD58BD25273F /* Build configuration list for PBXNativeTarget "HiDinosaurIOS" */;
+			buildPhases = (
+				1CF598CDCAD0D707A2CEF427 /* Sources */,
+				6E92F61F9CF4C7082B833D09 /* Resources */,
+				0D79DF1C71BB7349D1022C5A /* Bundle HiDinosaur resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HiDinosaurIOS;
+			packageProductDependencies = (
+			);
+			productName = HiDinosaurIOS;
+			productReference = 023893743059E01AE3EA766F /* HiDinosaur.app */;
+			productType = "com.apple.product-type.application";
+		};
+		94E31BC4EC53CD91B2A85C09 /* HiDinosaurIOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58582315D09F0CF9C710E0DC /* Build configuration list for PBXNativeTarget "HiDinosaurIOSUITests" */;
+			buildPhases = (
+				C43EA1F5E15852F58A1BE548 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				56C076701A07F8E190DD8AF1 /* PBXTargetDependency */,
+			);
+			name = HiDinosaurIOSUITests;
+			packageProductDependencies = (
+			);
+			productName = HiDinosaurIOSUITests;
+			productReference = B1992AC5C40DB66166F4E4B3 /* HiDinosaurIOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		571A803A2F415FF38A89FAA2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6302C4190867BB30AA037856 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					94E31BC4EC53CD91B2A85C09 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 6302C4190867BB30AA037856;
+					};
+				};
+			};
+			buildConfigurationList = D02CB0D98EB9AEE3332BCCD0 /* Build configuration list for PBXProject "HiDinosaurIOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5FCE0E7EBC6D4D4D8A303651;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 728B026E8C3ACCF0BE09CFB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6302C4190867BB30AA037856 /* HiDinosaurIOS */,
+				94E31BC4EC53CD91B2A85C09 /* HiDinosaurIOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E92F61F9CF4C7082B833D09 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				588AD91BE63DB728C2971B97 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0D79DF1C71BB7349D1022C5A /* Bundle HiDinosaur resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle HiDinosaur resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nAPP=\"${TARGET_BUILD_DIR}/${FULL_PRODUCT_NAME}\"\nROOT=\"${SRCROOT}/../Sources/HiDinosaurCore/Resources\"\nmkdir -p \"${APP}/ModelsHD\" \"${APP}/Sounds\"\n\nrsync -a \"${ROOT}/ModelsHD/\" \"${APP}/ModelsHD/\"\nrsync -a --delete \"${ROOT}/Sounds/\" \"${APP}/Sounds/\"\necho \"Bundled models/sounds into ${APP}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CF598CDCAD0D707A2CEF427 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB04D9175A9FD737CD248520 /* AVSafety.m in Sources */,
+				F51D76A743B0542CCA0CF986 /* AppController.swift in Sources */,
+				040377E6FE32C5028441C6BE /* AppViewModel.swift in Sources */,
+				6D3E5A146AEAFC629AF2E9B6 /* BackgroundFactory.swift in Sources */,
+				5F6F16BA96F44B2F15B12888 /* BonePose.swift in Sources */,
+				16B36668D6243E9C322D59A1 /* CameraConnectionConfigurator.swift in Sources */,
+				33AFF04A0903BBF4DA81C1D7 /* CameraTrackingSource.swift in Sources */,
+				27CECE1F868C42608D225410 /* DinosaurCatalog.swift in Sources */,
+				474368DB3D9343AE943190AD /* DinosaurRig.swift in Sources */,
+				F695EBFDE7B7DBC9D4C23923 /* ExpressionExtractor.swift in Sources */,
+				8F14C92F9D0CE3E815264377 /* GLTFLoader.swift in Sources */,
+				7E0813F2A29870D89908FC7A /* GeneratedRigBuilder.swift in Sources */,
+				CE1A65AF8313BE1BA48C5E9F /* HiDinosaurIOSApp.swift in Sources */,
+				CA7836076CE0E6CB393653BD /* HolidayLights.swift in Sources */,
+				0873C8EB5370FD6CC6671FDA /* IOSAdaptation.swift in Sources */,
+				7A5B76131D3F2ABA7056DC2E /* IOSAutotest.swift in Sources */,
+				DAD8FAD25CE09D59A15B8EFB /* IOSDesign.swift in Sources */,
+				FA1DED5B017E3A1F0575C153 /* IOSRootView.swift in Sources */,
+				1A610068F926399ECA9985A7 /* IOSViews.swift in Sources */,
+				50DA4C03CA245F3589AE073E /* Island.swift in Sources */,
+				FAF47FE75C55326BF218AF3B /* LatencyCompensator.swift in Sources */,
+				745C24174423CA124A0D57F5 /* MandarinListener.swift in Sources */,
+				8941D1B6980C748D43CDD40D /* MeshParts.swift in Sources */,
+				13338B61F63AEF01D387588B /* MockTrackingSource.swift in Sources */,
+				029CE3B965A5D070290539D9 /* MotionBadge.swift in Sources */,
+				F35997365894417A990E0CB6 /* OffscreenRenderer.swift in Sources */,
+				4303DBC5E8FC127A9381E65D /* OneEuroFilter.swift in Sources */,
+				10E5C7FE25A4D34B862FB42B /* PersonTracker.swift in Sources */,
+				B7B6AC8430FCB3DB783B6C43 /* PhotoAlbum.swift in Sources */,
+				69DE9F0B6875D87FB5E6C47D /* PlatformSupport.swift in Sources */,
+				1DB120040D09FC1B2E095693 /* Playbook.swift in Sources */,
+				69631D014F04306567A46C50 /* PoseMapper.swift in Sources */,
+				F5B95A5631AD3CC981850A94 /* PreviewGeometry.swift in Sources */,
+				432EB44A4AD20BFD3BCDFA76 /* RegionRigBuilder.swift in Sources */,
+				4D6722C76600E3C91B43CDF9 /* ResourceLocator.swift in Sources */,
+				C141EF790569933E614BB3BE /* RigBuilder.swift in Sources */,
+				48A712762049C380D51C9DD8 /* RoarAudio.swift in Sources */,
+				17B19D8A6785D2123AE06A69 /* SantaHat.swift in Sources */,
+				BCB98C57710E5BC638A093FB /* ScriptedCameraSource.swift in Sources */,
+				73C65026C77DC1185EFF3C76 /* Skinning.swift in Sources */,
+				78C9E68A85D457507BE3E7BB /* StageChecks.swift in Sources */,
+				703BC6D7F720138424A293BD /* StageEffects.swift in Sources */,
+				70C98777941A6DA99E69F923 /* StageGesture.swift in Sources */,
+				8871BED09BCAFCBF8563A104 /* StageScene.swift in Sources */,
+				36B725FBF45B1852AC59F565 /* TrackingDiagnostics.swift in Sources */,
+				E41B9D3DDFA4A9E122C75C5C /* TrackingTypes.swift in Sources */,
+				D6A5877481DD7410B0529EC5 /* VisionTracker.swift in Sources */,
+				D6D7B429C999C878C04DF88F /* VoiceCommand.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C43EA1F5E15852F58A1BE548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7962701E56C77F2A38328C3 /* HiDinosaurIOSUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		56C076701A07F8E190DD8AF1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6302C4190867BB30AA037856 /* HiDinosaurIOS */;
+			targetProxy = 6F16EC86AF5FB5C2DB5A0007 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		075E88B9489416E33E5DCED5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				DEVELOPMENT_TEAM = "";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../Sources/HiDinosaurAVSafety/include";
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hidinosaur.island.ios;
+				PRODUCT_NAME = HiDinosaur;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/BridgingHeader.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		29402EE6B0D102BDE8C1006B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hidinosaur.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HiDinosaurIOS;
+			};
+			name = Release;
+		};
+		4028ECC6B08067964F7B05F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4D8A366712C3E3A5CF08772E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6956CB86D7651D27F0CB8AE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				DEVELOPMENT_TEAM = "";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../Sources/HiDinosaurAVSafety/include";
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hidinosaur.island.ios;
+				PRODUCT_NAME = HiDinosaur;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/BridgingHeader.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C112526DCB451A2A133B3A37 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hidinosaur.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HiDinosaurIOS;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		58582315D09F0CF9C710E0DC /* Build configuration list for PBXNativeTarget "HiDinosaurIOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C112526DCB451A2A133B3A37 /* Debug */,
+				29402EE6B0D102BDE8C1006B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BDC09404C1A9CD58BD25273F /* Build configuration list for PBXNativeTarget "HiDinosaurIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6956CB86D7651D27F0CB8AE5 /* Debug */,
+				075E88B9489416E33E5DCED5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D02CB0D98EB9AEE3332BCCD0 /* Build configuration list for PBXProject "HiDinosaurIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D8A366712C3E3A5CF08772E /* Debug */,
+				4028ECC6B08067964F7B05F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 571A803A2F415FF38A89FAA2 /* Project object */;
+}

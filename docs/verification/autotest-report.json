@@ -1,0 +1,276 @@
+{
+  "failed": 0,
+  "generatedAt": "2026-12-19T02:17:51Z",
+  "macOS": "版本15.5（版号24F74）",
+  "note": "应用实例级自动化测试：使用真实 AppController / AppViewModel / SwiftUI 视图；面部与手部输入为模拟数据，摄像头状态为脚本化状态，未验证真实摄像头追踪效果。",
+  "passed": 38,
+  "results": [
+    {
+      "detail": "",
+      "id": "U1",
+      "inputSource": "SIMULATED",
+      "name": "应用启动后处于选择界面",
+      "passed": true
+    },
+    {
+      "detail": "实际 30 种",
+      "id": "U2",
+      "inputSource": "SIMULATED",
+      "name": "选择界面提供至少 30 种恐龙",
+      "passed": true
+    },
+    {
+      "detail": "30 个目录项 = 30 个物种，无重复",
+      "id": "U2c",
+      "inputSource": "SIMULATED",
+      "name": "选择界面无重复：30 物种各一项，全部程序化",
+      "passed": true
+    },
+    {
+      "detail": "每张卡片 18 帧转台序列",
+      "id": "U2b",
+      "inputSource": "SIMULATED",
+      "name": "选择界面 30 张预览图均为非空的 3D 渲染",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "U3",
+      "inputSource": "SIMULATED",
+      "name": "选择后进入互动界面",
+      "passed": true
+    },
+    {
+      "detail": "背景：海岸",
+      "id": "U4",
+      "inputSource": "SIMULATED",
+      "name": "互动界面已分配随机背景",
+      "passed": true
+    },
+    {
+      "detail": "yaw=0.50 jaw=0.96",
+      "id": "U5",
+      "inputSource": "SIMULATED",
+      "name": "模拟输入驱动头部与下颌",
+      "passed": true
+    },
+    {
+      "detail": "armRaiseLeft=1.00",
+      "id": "U6",
+      "inputSource": "SIMULATED",
+      "name": "模拟输入驱动前肢",
+      "passed": true
+    },
+    {
+      "detail": "初始隐藏 true，移动唤醒 true，再次隐藏 true",
+      "id": "U4b",
+      "inputSource": "SIMULATED",
+      "name": "进入无按钮，窗口内移动鼠标唤醒，静置三秒再次收起",
+      "passed": true
+    },
+    {
+      "detail": "1.32 → 1.15",
+      "id": "U7",
+      "inputSource": "SIMULATED",
+      "name": "缩放按钮可用",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "U8",
+      "inputSource": "SIMULATED",
+      "name": "返回选择界面",
+      "passed": true
+    },
+    {
+      "detail": "海岸 → 花田",
+      "id": "U9",
+      "inputSource": "SIMULATED",
+      "name": "切换到另一只恐龙并更换背景",
+      "passed": true
+    },
+    {
+      "detail": "slots=0#gen-triceratops,1#gen-oviraptor",
+      "id": "U11",
+      "inputSource": "SIMULATED",
+      "name": "第二位参与者加入后舞台出现第二只恐龙（随机物种）",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "U14",
+      "inputSource": "SIMULATED",
+      "name": "换景保持三种角色同台",
+      "passed": true
+    },
+    {
+      "detail": "474 帧 / 3.99 秒，平均 118.5 fps，帧间隔 P95 9.44 ms",
+      "id": "U15",
+      "inputSource": "SIMULATED",
+      "name": "三人模拟场景持续渲染",
+      "passed": true
+    },
+    {
+      "detail": "slots=1",
+      "id": "U11b",
+      "inputSource": "SIMULATED",
+      "name": "参与者离开后其恐龙退场（槽位释放）",
+      "passed": true
+    },
+    {
+      "detail": "yaw=3.20 elev=0.48 → reset",
+      "id": "U12",
+      "inputSource": "SIMULATED",
+      "name": "拖拽旋转：水平 360° 自由旋转、垂直俯仰限幅、重置复位",
+      "passed": true
+    },
+    {
+      "detail": "文件：<Temp>/HiDinosaur/HiDinosaur-20261219-101710-777-D0373D38.png",
+      "id": "U13",
+      "inputSource": "SIMULATED",
+      "name": "拍照：3 秒倒计时后当前画面保存到测试目录",
+      "passed": true
+    },
+    {
+      "detail": "未获得摄像头权限。请在「系统设置 › 隐私与安全性 › 摄像头」中允许 HiDinosaur。",
+      "id": "U10",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "关闭演示模式后走摄像头路径并给出权限提示（脚本化摄像头，不请求系统权限）",
+      "passed": true
+    },
+    {
+      "detail": "39 个文件",
+      "id": "P1",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "30 个独立叫声与 9 首场景音乐均可解码",
+      "passed": true
+    },
+    {
+      "detail": "海岸",
+      "id": "P2",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "春夏自动切换，场景音乐跟随",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P3",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "音乐开关关闭舞台伴奏",
+      "passed": true
+    },
+    {
+      "detail": "gen-triceratops,gen-diplodocus,gen-iguanodon,gen-therizinosaurus,gen-pterodactylus,gen-amargasaurus,gen-pachyrhinosaurus",
+      "id": "P4",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "三位玩家与四位独立访客一起看烟花",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P5",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "清场后保留参与者",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P6",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "模拟比 V 保持一秒只启动一次倒计时",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P7",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "手势合照写入测试目录",
+      "passed": true
+    },
+    {
+      "detail": "14 个音效",
+      "id": "P8",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "互动音效可解码，快门播放且保留雪声",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P9",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "连续两张照片分别保存并叠放",
+      "passed": true
+    },
+    {
+      "detail": "选中旧照片 true，返回上一张 true",
+      "id": "P10",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "预览时暂停手势，前后切换回到最新一张",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P11",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "照片独立过期，预览保留，关闭后恢复手势，清场停音",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P12",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "圣诞小镇背景音乐、礼物和铃声，离开后停止",
+      "passed": true
+    },
+    {
+      "detail": "3 位玩家，4 位访客",
+      "id": "P13",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "切离圣诞脱帽，返回后全部玩家和访客戴帽",
+      "passed": true
+    },
+    {
+      "detail": "唤醒 true，收起 true，匹配 true，消退 true",
+      "id": "P14",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "操作栏空闲 3 秒收起，左拳识别与提示同步，松手后消退",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P15",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "右拳触发伙伴，左右反馈相互独立",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P16",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "语音默认开启，中间识别结果稳定后跳舞",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P17",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "忽略否定句，重复听写只启动一次倒计时并生成照片",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "id": "P18",
+      "inputSource": "SCRIPTED-CAMERA",
+      "name": "玩法暂停，关闭语音后不执行，重开生效，退场停麦",
+      "passed": true
+    },
+    {
+      "detail": "27 张",
+      "id": "U4c",
+      "inputSource": "SIMULATED",
+      "name": "每个实时动作的图示单独渲染且互不相同",
+      "passed": true
+    }
+  ],
+  "total": 38
+}

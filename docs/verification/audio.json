@@ -1,0 +1,373 @@
+[
+  {
+    "name": "roar-allosaurus",
+    "duration": 2.303,
+    "lufs": -16.8,
+    "peak": 0.4623,
+    "sha256": "7f604393e2ec9ba539ed060803e61590517e6d39284d28c20e36a657a83062fa"
+  },
+  {
+    "name": "roar-amargasaurus",
+    "duration": 2.493,
+    "lufs": -16.8,
+    "peak": 0.453,
+    "sha256": "5633dc3c54f6341f65a50b6110463617da7d38f028b7f00fdaf70a84a544de52"
+  },
+  {
+    "name": "roar-ankylosaurus",
+    "duration": 1.818,
+    "lufs": -16.8,
+    "peak": 0.6414,
+    "sha256": "726fe01e411f8f25e37cbdc65a36a060dd6e3c3745698210784b5f9d60c58410"
+  },
+  {
+    "name": "roar-baryonyx",
+    "duration": 2.033,
+    "lufs": -16.8,
+    "peak": 0.5843,
+    "sha256": "01d098de5d9732ded68175197569aa946c05f75a00d8a28929a623ea60d93c89"
+  },
+  {
+    "name": "roar-brachiosaurus",
+    "duration": 3.093,
+    "lufs": -16.8,
+    "peak": 0.3925,
+    "sha256": "b7bb1f16f589f41db659c2ba65650b0673f9a93ef9a370c23fc4185981e6831a"
+  },
+  {
+    "name": "roar-carnotaurus",
+    "duration": 1.843,
+    "lufs": -16.8,
+    "peak": 0.4418,
+    "sha256": "e5cb24120282b99a4b03ef2f5b945d3cb8179ef379de2ce9f1cdc8d03d400f70"
+  },
+  {
+    "name": "roar-ceratosaurus",
+    "duration": 2.367,
+    "lufs": -16.8,
+    "peak": 0.5692,
+    "sha256": "86d7f270d0af8831bd80cb24f7e31765c97fc73884275661a74f03bfe205af3e"
+  },
+  {
+    "name": "roar-compsognathus",
+    "duration": 1.489,
+    "lufs": -16.8,
+    "peak": 0.4793,
+    "sha256": "1f7e6c25a9045eea010ee3007b273f9762f556058715221c30f4a6465e8a3b7f"
+  },
+  {
+    "name": "roar-corythosaurus",
+    "duration": 2.183,
+    "lufs": -16.8,
+    "peak": 0.413,
+    "sha256": "3f12f5c90ffd1baaa38fec07507e2392d4f19e0c9386785739120e5fd300e77d"
+  },
+  {
+    "name": "roar-dilophosaurus",
+    "duration": 2.247,
+    "lufs": -16.8,
+    "peak": 0.7816,
+    "sha256": "a1b763093a01dbb7d3bf553063d74723c2040967e574a4ab011f8c9eb2867eb4"
+  },
+  {
+    "name": "roar-diplodocus",
+    "duration": 3.153,
+    "lufs": -16.8,
+    "peak": 0.5059,
+    "sha256": "05d46103aa30fe2e44625d963d2d814274b5604c3393ce5d10ff62861273bb01"
+  },
+  {
+    "name": "roar-dracorex",
+    "duration": 1.973,
+    "lufs": -16.8,
+    "peak": 0.5238,
+    "sha256": "aa20e621a4ca4085e4b5007ce19b4f3f90192af37bb6d3776f2046a8b040b2b0"
+  },
+  {
+    "name": "roar-edmontonia",
+    "duration": 2.65,
+    "lufs": -16.8,
+    "peak": 0.4811,
+    "sha256": "e8a103ae601ae0fbb99a8565f37c5fd5f91a06fbd08ac576882bf7aa3c0ae487"
+  },
+  {
+    "name": "roar-gallimimus",
+    "duration": 1.803,
+    "lufs": -16.8,
+    "peak": 0.3601,
+    "sha256": "59b99f68300c73713bac893371fa382dca8a0df98b90523ea01e729f7dd66755"
+  },
+  {
+    "name": "roar-iguanodon",
+    "duration": 1.803,
+    "lufs": -16.8,
+    "peak": 0.5347,
+    "sha256": "cef1129f472d8578c90c9a95ad07a88179e86fb249bfcff495287088a59c0c07"
+  },
+  {
+    "name": "roar-kentrosaurus",
+    "duration": 2.046,
+    "lufs": -16.8,
+    "peak": 0.5686,
+    "sha256": "e2c8cb7d5e6ecf45961af9aa40b9249414b2204fe1895fa3e9f72f9c776226a6"
+  },
+  {
+    "name": "roar-microraptor",
+    "duration": 1.612,
+    "lufs": -16.8,
+    "peak": 0.6837,
+    "sha256": "a6a3a2751524659381269a7588bd5c43ddb227fd46ff65ca57208f20ece145de"
+  },
+  {
+    "name": "roar-oviraptor",
+    "duration": 1.953,
+    "lufs": -16.8,
+    "peak": 0.5131,
+    "sha256": "5ce71ff8410bdfb1b73b3095c48222ebed6ac72d16a49298810fccb12e8e1cfc"
+  },
+  {
+    "name": "roar-pachycephalosaurus",
+    "duration": 2.444,
+    "lufs": -16.8,
+    "peak": 0.7628,
+    "sha256": "91f27e8529698ccc6f89eec23a3c4fba592ef0d18c6c42d0d9a497151b9eb6d6"
+  },
+  {
+    "name": "roar-pachyrhinosaurus",
+    "duration": 1.893,
+    "lufs": -16.8,
+    "peak": 0.734,
+    "sha256": "80e61413b330b0cb61b0ab8194f4e12207fac8205b7e69510bd7dde2bf4a1281"
+  },
+  {
+    "name": "roar-parasaurolophus",
+    "duration": 2.883,
+    "lufs": -16.8,
+    "peak": 0.4795,
+    "sha256": "f4b772b8923b01d5d3f5f7aa8fd9c4e5e548ee11827ef90d49bc9e4c260befc6"
+  },
+  {
+    "name": "roar-plesiosaurus",
+    "duration": 2.593,
+    "lufs": -16.8,
+    "peak": 0.4013,
+    "sha256": "2eeb74f7ed2c0d625ae9e17ec0bb53c6766ccc73e4dae5531ddc2f052c0fc855"
+  },
+  {
+    "name": "roar-pterodactylus",
+    "duration": 2.373,
+    "lufs": -16.8,
+    "peak": 0.6266,
+    "sha256": "95598b87763637b64e9f88e4447c260f89129d32b7112bc283044a53fabe2cf8"
+  },
+  {
+    "name": "roar-spinosaurus",
+    "duration": 2.713,
+    "lufs": -16.8,
+    "peak": 0.557,
+    "sha256": "baa2fd16936ef17f1fcaf24e262465a28020e44133d341da917a84b428e5d2d8"
+  },
+  {
+    "name": "roar-stegosaurus",
+    "duration": 2.293,
+    "lufs": -16.8,
+    "peak": 0.4547,
+    "sha256": "36fcab55f96720567254911466c30c4e737014e5ab0da49f40116bfd82be8970"
+  },
+  {
+    "name": "roar-styracosaurus",
+    "duration": 1.953,
+    "lufs": -16.8,
+    "peak": 0.4923,
+    "sha256": "cdfd0070b85c0570de625d0331364f0a14658f78df973e655bbf4e41f7749cd8"
+  },
+  {
+    "name": "roar-therizinosaurus",
+    "duration": 2.313,
+    "lufs": -16.8,
+    "peak": 0.5757,
+    "sha256": "79c94a1060a021a017c5d4441943747775e93ab26ceb86800ba06cbb4fef124f"
+  },
+  {
+    "name": "roar-trex",
+    "duration": 2.583,
+    "lufs": -16.8,
+    "peak": 0.6693,
+    "sha256": "1fe46dec175abe39d44c7c40f92db85e4579f6c572aae9767085035e22c3062b"
+  },
+  {
+    "name": "roar-triceratops",
+    "duration": 2.713,
+    "lufs": -16.8,
+    "peak": 0.5384,
+    "sha256": "99e4ccebfb8ca87389219c7ab2856aabba9a9df6a9ea256cb2f636463b8a871d"
+  },
+  {
+    "name": "roar-velociraptor",
+    "duration": 1.819,
+    "lufs": -16.8,
+    "peak": 0.6061,
+    "sha256": "cb9d50245e8c9bb1d146c871cd3accdd733d97359f7b78901d5669e6266f413a"
+  },
+  {
+    "name": "bgm-christmas",
+    "duration": 33.112,
+    "lufs": -21.52,
+    "peak": 0.352,
+    "sha256": "a70624f8876006b5cb03a97e1521a930153f7c8a751dac7b419409171361e87e"
+  },
+  {
+    "name": "bgm-desert",
+    "duration": 40.008,
+    "lufs": -21.51,
+    "peak": 0.3888,
+    "sha256": "810840b61ad9788c5e52a593957d21d40160ec710f2f919b8948072580f32906"
+  },
+  {
+    "name": "bgm-ice",
+    "duration": 49.226,
+    "lufs": -21.51,
+    "peak": 0.3667,
+    "sha256": "ea4b4cdcfc112deaef6d3d0fd5efcbcfa1d353cb00f7ad24d4daac22311650cd"
+  },
+  {
+    "name": "bgm-jungle",
+    "duration": 35.55,
+    "lufs": -21.51,
+    "peak": 0.394,
+    "sha256": "f811b29e18f0aa07b46e0cbfd13aabebce5fc996ba6c1dbb6f457cea132753b4"
+  },
+  {
+    "name": "bgm-meadow",
+    "duration": 34.296,
+    "lufs": -21.51,
+    "peak": 0.3988,
+    "sha256": "62f0109282e267f92c1e8474d56c3550b387e9b4da1975b4b1bcb27b7c386b88"
+  },
+  {
+    "name": "bgm-night",
+    "duration": 56.471,
+    "lufs": -21.51,
+    "peak": 0.4154,
+    "sha256": "d7446ec0efbcb4a94364cc74f8b75493f49ced4d8706322f79fb3943d0077705"
+  },
+  {
+    "name": "bgm-ocean",
+    "duration": 41.749,
+    "lufs": -21.51,
+    "peak": 0.4275,
+    "sha256": "2b3938edeb847d12e653d1ee294b1891d4ad7d676ac3cadd29885c112203fd4f"
+  },
+  {
+    "name": "bgm-savanna",
+    "duration": 46.254,
+    "lufs": -21.51,
+    "peak": 0.3547,
+    "sha256": "f0c357baf1e8536341615803850a2744db5e4e1cd03bc88d22ea66cfbfc09ab2"
+  },
+  {
+    "name": "bgm-volcano",
+    "duration": 38.406,
+    "lufs": -21.51,
+    "peak": 0.4797,
+    "sha256": "26e4fcb99d814522f21ad52440a13054ede5340b209f8cb47ccd3ca158878f66"
+  },
+  {
+    "name": "fx-bubbles",
+    "duration": 10.0,
+    "lufs": -21.0,
+    "peak": 0.6242,
+    "sha256": "554a74d53128ec2577e909e9bae12ef39bcba0693575fa026661f88f7befee50"
+  },
+  {
+    "name": "fx-christmas",
+    "duration": 10.0,
+    "lufs": -21.0,
+    "peak": 0.3839,
+    "sha256": "1df9911c004952b5c384b89f1fbecc4abc690eccf1be9d49d8f49a6b0ba23675"
+  },
+  {
+    "name": "fx-dance",
+    "duration": 2.2,
+    "lufs": -21.0,
+    "peak": 0.3259,
+    "sha256": "c654d8bc4080dfd2505951f6612667591a9938f49ff73476e5f0fd249e0a74af"
+  },
+  {
+    "name": "fx-fireworks",
+    "duration": 6.7,
+    "lufs": -20.65,
+    "peak": 0.74,
+    "sha256": "0abecea2f048accd9e9a60fced74bbb34f59193bbed3817b85771d49562ac21c"
+  },
+  {
+    "name": "fx-grow",
+    "duration": 2.2,
+    "lufs": -21.0,
+    "peak": 0.3424,
+    "sha256": "32c2d19229259f8ccd9f05b8b6195e71c3c521f57f9901f006f89f53c4945a31"
+  },
+  {
+    "name": "fx-guests",
+    "duration": 2.2,
+    "lufs": -21.0,
+    "peak": 0.4089,
+    "sha256": "4806067afd81078b26e13062b9210a09c55074d9eb011324758fc8212acb2ab9"
+  },
+  {
+    "name": "fx-hearts",
+    "duration": 8.0,
+    "lufs": -24.0,
+    "peak": 0.2922,
+    "sha256": "7fdf46987f2513912deaa52aaddfcf6159328f5ff781bf839eadfafc495f04a2"
+  },
+  {
+    "name": "fx-jump",
+    "duration": 1.55,
+    "lufs": -18.0,
+    "peak": 0.737,
+    "sha256": "d545abdd4e82fb5ec3e187470905cc4700d0faa8de76e025a084914b27a8355a"
+  },
+  {
+    "name": "fx-petals",
+    "duration": 9.0,
+    "lufs": -24.0,
+    "peak": 0.2789,
+    "sha256": "4d24dbfe42acaf086be1a5cd9a2376829f7db0baab26e2820b173ff04daecdd8"
+  },
+  {
+    "name": "fx-photo",
+    "duration": 0.41,
+    "lufs": -20.5,
+    "peak": 0.74,
+    "sha256": "ac62cdd2762a71b3aa6f5322be682a2e42c465eb2a1f4550181f111f1701cc16"
+  },
+  {
+    "name": "fx-rain",
+    "duration": 12.0,
+    "lufs": -24.0,
+    "peak": 0.302,
+    "sha256": "81c9069cd7316b9bf34d2ce12ef0e70c24ae704d948964c6ac4aa7940c878ad0"
+  },
+  {
+    "name": "fx-shrink",
+    "duration": 2.2,
+    "lufs": -21.0,
+    "peak": 0.3506,
+    "sha256": "2f5304efaaa37e5942e7a69b5f2d3b5dbb18a6acae431035b005df1a9d2ac8e6"
+  },
+  {
+    "name": "fx-snow",
+    "duration": 14.0,
+    "lufs": -26.0,
+    "peak": 0.2328,
+    "sha256": "91f8f111e96b91d0df2dad7394f6105d9c25dd6e17b5fd78fd65847252335168"
+  },
+  {
+    "name": "fx-spin",
+    "duration": 2.15,
+    "lufs": -20.0,
+    "peak": 0.3484,
+    "sha256": "8699e32b3756aff0e15dd9cf02525606be1fd2521b8b993e0a3681c06aadbfde"
+  }
+]
